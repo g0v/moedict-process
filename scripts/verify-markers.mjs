@@ -1,15 +1,15 @@
 #!/usr/bin/env bun
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
+import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { scanCorpus } from './gif-semantics.ts';
 
 const source = 'https://dict.variants.moe.edu.tw/dictView.jsp?ID=73607&la=0';
 const citation = '《集韻．平聲．支韻》：「釃，以水&4364_.gif;糟。」';
 const approved = { lang: 'a', title: '釃', field: 'q' };
-const markerPattern = /&[0-9a-f]+_\.gif;/g;
 const book = 'bend/markers';
 const json = file => JSON.parse(readFileSync(file, 'utf8'));
 
@@ -56,35 +56,12 @@ function checkInventory(lookup) {
 function checkCorpus(root, occurrences, lookup) {
   const actual = [];
   let hits = 0;
-  const plain = s => s.replace(/[`~]/g, '');
-  for (const [lang, folder] of Object.entries({ a: 'pack', t: 'ptck', h: 'phck', c: 'pcck' })) {
-    const dir = join(root, folder);
-    const files = readdirSync(dir).filter(name => name.endsWith('.txt'));
-    assert(files.length > 0, `empty ${dir}`);
-    for (const name of files) {
-      const raw = readFileSync(join(dir, name), 'utf8');
-      if (!raw.includes('_.gif;')) continue;
-      const before = actual.length;
-      for (const entry of Object.values(JSON.parse(raw))) {
-        for (const h of entry.h ?? []) {
-          for (const d of h.d ?? []) {
-            for (const field of ['q', 'f']) {
-              for (const value of [d[field] ?? []].flat()) {
-                const text = plain(value);
-                for (const [marker] of text.matchAll(markerPattern)) {
-                  const row = { marker, lang, title: plain(entry.t), field };
-                  const cp = lookup(marker, reviewed(row, h.b, text));
-                  if (cp) hits++;
-                  assert.equal(cp, marker === '&4364_.gif;' ? 0x4364 : 0, JSON.stringify(row));
-                  actual.push(row);
-                }
-              }
-            }
-          }
-        }
-      }
-      assert.equal(actual.length - before, raw.split('_.gif;').length - 1, `unaccounted marker in ${name}`);
-    }
+  for (const { marker, lang, title, field, reading, text } of scanCorpus(root)) {
+    const row = { marker, lang, title, field };
+    const cp = lookup(marker, reviewed(row, reading, text));
+    if (cp) hits++;
+    assert.equal(cp, marker === '&4364_.gif;' ? 0x4364 : 0, JSON.stringify(row));
+    actual.push(row);
   }
   const keys = rows => rows.map(row => JSON.stringify(row)).sort();
   assert.deepEqual(keys(actual), keys(occurrences));

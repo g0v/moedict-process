@@ -153,11 +153,15 @@ bun run verify
 
 ### 引文與釋義中的圖字標記
 
-[`data/gif-markers.json`](data/gif-markers.json) 是獨立清冊，不會改寫辭典或
-pack。19 種標記共 21 處，只有「釃」ㄌㄧˊ 的《集韻》引文核准
-`&4364_.gif;` →「䍤」。`verified` 不代表可以全文取代。其餘 18 種保留原樣。
-`bun run verify:markers <dictionary>` 可唯讀核對含 `pack`、`ptck`、`phck`、
-`pcck` 的目錄。詳見[標記驗證](docs/bend-verification.md#gif-markers)。
+[`data/gif-semantics.json`](data/gif-semantics.json) 保留 19 張教育部原圖及
+21 處原文。畫面顯示原圖，搜尋、複製、朗讀與輔助科技使用 `text`。
+例如「安枕」的詩題顯示 `f2bd4_.gif`，複製得到「枕上」；詩句裡原有的
+「枕」不變。「釃」的「䍤」也保留原圖。不要全域取代字串或套用字型。
+
+`bun run verify:semantics` 可離線驗證。加上含 `pack`、`ptck`、`phck`、
+`pcck` 的目錄路徑，可唯讀比對每個位置。原[核准清冊](data/gif-markers.json)
+與[考證資料](data/gif-marker-review.json) 分別保存先前的轉寫決定和字形證據，
+不用來改寫辭典或 pack。詳見[標記驗證](docs/bend-verification.md#gif-markers)。
 
 ### Golden tests（legacy 對照）
 

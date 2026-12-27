@@ -92,6 +92,44 @@ and `f7bd225` (Cross-Strait structural comparison).
 
 ## GIF markers
 
+### Original image, accessible text
+
+Use `data/gif-semantics.json` for display and text extraction. Keep the
+packed record intact. For each `markers[]` record:
+
+* `marker` is the literal token. `image` contains the original GIF bytes as a
+  data URL. `sha256` hashes those bytes, not the URL. `source` opens that
+  image on the Ministry of Education's *Revised Mandarin Dictionary* site.
+  All 19 files matched the [Ministry archive](https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/download/dict_revised_pic_2015_20260929.zip)
+  byte for byte. The archive hash and textual witnesses are in
+  `data/gif-marker-review.json`. The historical 䍤 image is pinned separately.
+* `text` is the reading form for search, indexing, selection, copying, speech
+  and assistive technology, **not** a claim about the glyph's shape. For
+  example, the two 將 images share a reading but not a file or a variant ID.
+  Never remap that character globally. Provide the reading only once to
+  assistive technology, and expose the image source through a keyboard-
+  accessible control.
+* `variantIds` links to the [Dictionary of Chinese Character Variants](https://dict.variants.moe.edu.tw/).
+  Use `https://dict.variants.moe.edu.tw/search.jsp?ID=7&WORD={id}&WORD=`.
+  The empty list for 複 means no exact variant number was established.
+  Use 葉, not the other headword 䈎, for 荷葉浦中. The reading 彝 corresponds
+  to the dictionary's 彞 headword. Preserve the original order of the title.
+* Each occurrence identifies `lang`, `title`, `reading` (the original
+  pronunciation), `field` (`q` or `f`), `text` (the **whole original field**
+  without backticks or tildes, still containing the tokens) and `position`
+  (zero-based among **all** GIFs in that field). Match the complete anchor
+  and literal token before exposing an image or semantic reading. Match on
+  the original, not an incrementally rewritten string. In 宏儒碩學 the two
+  楊 tokens are at positions 0 and 3, not 0 and 1. An unknown or changed
+  context does not authorize a substitution.
+
+`bun run verify:semantics` checks the evidence, GIF content and anchors
+offline. `bun run verify:semantics "$dictionary"` also compares the full
+occurrence multiset against all four pack directories. These are executable
+data checks, not a proof about a web browser or screen reader.
+
+### Historical transcription gate
+
 `data/gif-markers.json` is a review inventory, not a substitution table.
 Its UTF-8 bytes use two-space JSON indentation and a final LF. Markers are
 sorted as ASCII strings. Occurrences are sorted by title, with duplicates
@@ -99,9 +137,10 @@ preserved. Each `q` is a quotation and each `f` is definition text. Of 21
 occurrences, four are `f` (衝犯、瘜肉、撥蠟法、咳唾成珠); the other 17 are
 `q`. Both mentions of `&f2d9e_.gif;` in one 宏儒碩學 quotation count.
 
-Only the Mandarin headword 釃, reading ㄌㄧˊ, field `q`, in the exact text
+Only the original transcription approval for 釃, reading ㄌㄧˊ, field `q`, in the exact text
 `《集韻．平聲．支韻》：「釃，以水&4364_.gif;糟。」` after removing link marks
-has an approved reading of the marker: 䍤 (U+4364). The
+maps the marker directly to 䍤 (U+4364). This separate proof does not
+authorize discarding that image. The
 [Ministry of Education entry B05267](https://dict.variants.moe.edu.tw/dictView.jsp?ID=73607&la=0)
 returned HTTP 404 on 2026-12-27, but its HTML `Description` metadata
 contained reading ㈡ and the quotation with 䍤. No other spelling has

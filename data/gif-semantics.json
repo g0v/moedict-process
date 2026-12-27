@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "markers": [
+    {
+      "marker": "&024640008a_.gif;",
+      "text": "複",
+      "variantIds": [],
+      "source": "https://dict.revised.moe.edu.tw/char/024640008a_.gif",
+      "sha256": "bbb768471bb9403f1bed112aa1ba389bb6c4b512e3b9f51989f93fb1363cf05e",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZxAKamprKysv39/UxMTJycnMHBwQcHB29vb+rq6ggICKurq8XFxWtra9vb25KSknl5eXJyci0tLVhYWE9PT4GBgePj46+vr2pqau3t7bq6uvHx8b6+vszMzNbW1nd3d4yMjHV1dVpaWhISEqKiomxsbGFhYTw8PCkpKQQEBM/Pz2hoaL+/v5WVlRAQEOzs7MPDw4uLi8LCwiYmJp+fn0JCQlZWVo6OjmVlZWdnZ4KCgsbGxnp6euvr66WlpaOjow0NDejo6PLy8j4+PoSEhH5+fjQ0NO/v77i4uFBQUGNjY/f395SUlPj4+MTExF9fXyIiIktLSwAAAH19fbe3t42Njfn5+QoKCqqqqioqKvX19efn50FBQfv7+0hISG5ubklJSSQkJHt7eycnJ+Li4tTU1EZGRgkJCc3NzUNDQ9nZ2eXl5aGhofb29hkZGbGxsdra2vr6+v///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA3EALAAAAAAUABQAAAflgHGCg4SFhoeIiQABAoMDBImDBQYHgggJCgsMDA2JDg+CEBESExQKFZGCFheNGBkakRsccR0eHyAHISIFhSMkJSYnKClxKiuCLC0uhS8wMS4yL4IzNDUzNjeJODmDOjsCPCE9iD4/QINBQkNERUaHR0hJETBKcUskcUxNjYVNJUwXRpg45uRJDShRpBSaQqVKnAvH4iCwMiLOFSxZCmkZtOUYly4vvAz5AiASmBUawsSIU0WMiDGRoqyowCQOGQkfyphRcaamITRp4qhZoyBIHDZdokRp4wFDoXqHlLiZ8gZOqkiBAAA7",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "苔紙",
+          "reading": "ㄊㄞˊ ㄓˇ",
+          "field": "q",
+          "text": "宋．陸游〈予所居南竝鏡湖北則陂澤重&024640008a_.gif;抵海小舟縱所之或數日乃歸〉詩：「歸來寫苔紙，老憊無傑句。」",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "marker": "&20a64_.gif;",
+      "text": "原",
+      "variantIds": [
+        "A00461-001"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/20a64_.gif",
+      "sha256": "83ccb86be1230c7abfff83ad6ef1f7732d1ad5f3ff9b8f80a46f05c5dff78295",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAKIEAL+/vwAAAICAgEBAQP///wAAAAAAAAAAACH5BAHoAwQALAAAAAAUABQAAANiSLrcTgC8BoJYIujNe8DfJGbKMAEXQxLBILywMAQSqFjParNpoyurVgw284Vwjh8h2FOFMCnhy/IqqlK1m2jZa2kJLkcYbPqSsywFoGwG09SmdeNZCgnWPZRSLn8M2FuBDAkAOw==",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "施予",
+          "reading": "ㄕ ㄩˇ",
+          "field": "q",
+          "text": "宋．度正〈故太&20a64_.gif;王夫人墓誌銘〉：「夫人治家有法度，量入為出。以是伏臘之計，常綽然有餘。性好施予，内賙其親戚，外及其鄉黨，婚者、喪者、生子者皆給之。」",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "marker": "&22471_.gif;",
+      "text": "彝",
+      "variantIds": [
+        "A01266-024"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/22471_.gif",
+      "sha256": "38e2322db403d3573a2a2d5917f17c9c5531ef7864ea12b1e31387861cdd7027",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZuAP7+/vv7+7CwsKKionJycjU1Ne7u7t/f38jIyNDQ0GhoaFhYWPz8/O3t7WVlZXBwcDg4OICAgP39/X19fcDAwGBgYHt7e0hISOvr69LS0ubm5qurq0ZGRsTExNvb229vb7q6uvn5+fj4+EdHR83NzVpaWvb29kRERIKCgq6urjw8PNjY2NfX18fHx4SEhLi4uMbGxsLCwuDg4D4+PvX19UpKSjMzM8vLy/Pz81JSUm5ubk1NTTExMWFhYTAwMKSkpHR0dI6OjhQUFExMTK+vr7W1tcPDw/Hx8WxsbJ6enlFRUS8vL5ubm+zs7FRUVEJCQrOzs2RkZOXl5aCgoKWlpSoqKre3t+/v74yMjMHBwdzc3NTU1NbW1oeHh5CQkIGBgQQEBDY2NouLi87Ozn9/f2dnZ4qKisnJyW1tbRgYGH5+fszMzImJiefn5////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA24ALAAAAAAUABQAAAf/gG6Cg4SFAAGFAgMCjI2OAgQFBoQHCAmXmJkJCgsMgw0OD6KjpKIQEYUGEoWsEROFFBUWEbS1thUXGIMZGm4bHB0ZHoMfIL4hhCIjJAIlJicogikqK24sFciDLS4CDy8wMW4yMw2CNDU2N244OToPOzwPPT4/QEE5pzpCH0M4gkRFuhnxdwSAGyRJ3CRQ4mbVuiVMujVxYsxNiyeIoCAZxECHOgFR3EhhOAUIDioTqlgZBOCKoBZYXvbIMkiLETcGBW3RcKVnzwknuPjsOQBCLzdMunhZ6uULmC9BmEqFwUpcGDFuxpApY+aMQ1Zc0KioKIhBkRFp1JgYtKbLBxQZD6oKylKFzaA2nuQSkpA3EAA7",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "把飯叫饑",
+          "reading": "ㄅㄚˇ ㄈㄢˋ ㄐㄧㄠˋ ㄐㄧ",
+          "field": "q",
+          "text": "宋．蘇軾〈答程&22471_.gif;仲推官書〉：「所示自是一篇高文，大似把飯叫饑，聊發千里一笑。」",
+          "position": 0
+        },
+        {
+          "lang": "a",
+          "title": "撥蠟法",
+          "reading": "ㄅㄛ ㄌㄚˋ ㄈㄚˇ",
+          "field": "f",
+          "text": "脫蠟灌鑄青銅器的方法。利用蠟的可塑性及加熱溶解的特性，先鑄造蠟塑模型，再將蠟模以黏土或沙覆蓋，製成鑄模，留下澆口及出氣孔。加熱時，蠟模熔化而流出。再將銅液注入，冷卻後，敲開鑄模，取出鑄品，加以整修，即得與蠟塑模型相同的青銅器。見宋．趙希鵠《洞天清錄．古鐘&22471_.gif;鼎器辨》。",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "marker": "&3898_.gif;",
+      "text": "廉",
+      "variantIds": [
+        "A01222-001"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/3898_.gif",
+      "sha256": "a3bf6194b3abb1057d5903c0a5ccd9f518b240e13c6c1da4f3fc5c0c2bea506d",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZpAOHh4f39/dDQ0EFBQeTk5LCwsP7+/np6epOTk+Pj4zU1NaysrCkpKVtbW3BwcGlpaWdnZ2tra21tbWNjY2hoaGBgYPr6+jAwMPHx8VxcXLi4uLm5uRgYGMDAwO3t7R0dHd/f31dXV6GhodjY2MzMzFhYWGpqalJSUmRkZEtLS25ubiIiIjMzM/T09ICAgKCgoEBAQOjo6JCQkDg4OEZGRhwcHAgICLW1tdbW1vf39zs7O/b29s3Nzfj4+FBQUL29vXh4eCYmJq6urmVlZSAgICgoKHR0dMjIyPv7+xYWFtfX1+7u7u/v75aWlsPDwzw8PLS0tDIyMvLy8vX19dzc3MfHx7y8vIODg5qammFhYY2Njaenp6amplFRUfn5+TQ0NPPz8xkZGezs7Ovr6w8PD9PT056engwMDFpaWv///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA2kALAAAAAAUABQAAAf/gGmCg4MAAYSIiYMCAwSKgwUGiQcIhAkKC4MMDQ4ODxCdERKdEw4UFRMWghcCghgZGoQbHB2JrIMeH4MgIY5pIiODFyQlJp0nKA4mKSqdEissLautgy4vaQIwgzGItzLGMzQODTWdDTY3hBc4aTmH1tjaaR06O+o8PdXX2YIdPj9AVKUJIqTCkE4zfLigQMSFiwpFjDg4IogDEkLw+M3zQShAkjQtlCxhAqQJEydPmDCBEkXKoARR0iAB4rCmTYdOBv0YImhKLQFUBAkRVMUKoStD02DhkWZHFkFatgjKwmVQFy9peHyRlOYChjRgwohJM4ZMmaxm0lg5E0tQkGBpFFJAEYRGSxoCknAwfblNIIYpaQIBADs=",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "咳唾成珠",
+          "reading": "ㄎㄜˊ ㄊㄨㄛˋ ㄔㄥˊ ㄓㄨ",
+          "field": "f",
+          "text": "比喻言談不凡或文詞優美。宋．陸佃〈適南亭記〉：「自其少時，已有詩名，咳唾成珠，人以傳玩。」宋．陳淵〈賀楊&3898_.gif;訪轉官〉：「恭惟某官，異才超絕。偉量宏深，咳唾成珠久已。」也作「欬唾成珠」。",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "marker": "&4364_.gif;",
+      "text": "䍤",
+      "variantIds": [
+        "C10518"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/4364_.gif",
+      "sha256": "6f28ceffe832bd44c95a762c91f8562fd8e38f268beae2c1347afea37307c501",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZrAP7+/vv7+1xcXJycnKCgoGdnZzc3N+7u7jAwMLa2ttDQ0CcnJ3V1dWhoaF5eXvz8/N/f35CQkICAgI2NjZqamrCwsCEhIWNjY1hYWH9/f1JSUsLCwqKionp6ep2dnbGxsVlZWZ6envn5+WBgYEBAQF9fX05OTjw8PFZWVoGBgefn56ampp+fn7u7uyYmJre3t+jo6GxsbDg4OObm5nBwcG5ubhgYGGFhYWRkZOHh4WJiYnFxcU1NTd7e3vHx8djY2Ds7O/39/UZGRtbW1vDw8CsrK0tLS8DAwL29vfr6+vPz81FRUdPT07W1tR4eHnJycjIyMoaGhrOzs8HBwevr68nJyXx8fL6+vigoKHh4ePT09C8vL1tbWxISEh8fH+/v7y0tLcrKyjQ0NExMTNvb28zMzHR0dODg4MPDw/X19fb29v///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA2sALAAAAAAUABQAAAf8gGtrAIKFhoYAAYYCAwSOj5COBQYHhQgJCgoJC5kKDA2dDQ4PlhCCEAiFERKFEhOGCxQVFRQWsxUXGLcYGYYaG50KHB3BmR4fh8kgyIghIoICI9LSJCUmJifTIygIKYIqhIIrLCgBLS4vazAxMjOFNDU2HRILNzccODk6MTs8PT6GfgAJskbIECJFjKwZcWQNEh1JCilZwqSJCSeKEPxYg+ICDg5PoCQQFMWUlClUBCGosqaDlSsBAKRIZwhLlkJItKzRAmALjmSCinDRpq2LKaBevihduhTM0UNhxEiYSpWqjacSx5ABqrLMoR9mznAVJAbNoTRjC6kJJygQADs=",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "釃",
+          "reading": "ㄌㄧˊ",
+          "field": "q",
+          "text": "《集韻．平聲．支韻》：「釃，以水&4364_.gif;糟。」",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "marker": "&f021a_.gif;",
+      "text": "侍",
+      "variantIds": [
+        "A00132-001"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/f021a_.gif",
+      "sha256": "6bc57edd81b3f0bcab778df0df5ff29b9016e3bd60fb6df7c93fc9f23f258afc",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZWAPHx8f7+/vb29m5ubhoaGs/Pz1NTUyEhIcvLyysrK7+/v2BgYKOjo/f399vb2y0tLdra2u/v71paWqWlpYiIiC8vL+Dg4IWFhZSUlP39/Xd3d4CAgDAwMFhYWLW1tTExMfLy8rCwsKysrAMDA2dnZ4mJid7e3kxMTAsLC/r6+nR0dGhoaERERGJiYnBwcCAgIDU1NZycnLKyshAQEKenp4yMjOnp6YKCgn9/fzs7O8XFxfn5+eHh4fz8/OLi4urq6nh4eO7u7l1dXcHBwXV1dUBAQNXV1bGxsU9PT5OTkzc3N/Pz8/X19efn55iYmFRUVISEhOjo6BEREdLS0s3Nzfv7+////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA1YALAAAAAAUABQAAAfGgFaCVgABg4ICh4qDAwQFhwYHCIuHCQqKCwyDDYsOD1YNEBGjEhOjFBUWihcYVhkaG7EcHbGxHocZHyCLCyGUgiIjJLy+gyUmghknKCkqK7UbLC21Li8wAFYxMjO/gjQ1yII2N1bc3Tg5OjuCPD3lVj4/o/OjQEBBJ0LrgtxDRNC1ihSpZWSQOUFHMhyKRemglQJIfgxiuMihlSRKDFmhqMjiEgJMBHE8ZFHRSIMKFTVxEuIJlIZRKAmoIWUKJSopF1XBdigQADs=",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "施予",
+          "reading": "ㄕ ㄩˇ",
+          "field": "q",
+          "text": "宋．蘇軾〈上劉&f021a_.gif;讀書〉：「非有君長之位，殺奪施予之權，而天下環向而歸之。」",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "marker": "&f04fb_.gif;",
+      "text": "允",
+      "variantIds": [
+        "A00265-002"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/f04fb_.gif",
+      "sha256": "99f59298e7fcce9c79a8f134109a06353558c90de3d21fb0dd625519c935a46c",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZZAPf39/Ly8hgYGIODg5CQkEFBQefn5/7+/vn5+RcXF83Nzb6+vh4eHp2dnXx8fGpqalhYWFxcXMPDw+Dg4CcnJ/Hx8djY2A0NDebm5kpKSry8vFJSUnp6eqioqHJycsLCwhsbG9bW1lRUVOnp6d/f39DQ0MTExLe3t6mpqZycnCsrKzIyMg8PDzAwMElJSWRkZH19fZmZmbW1tV9fX0JCQrOzs/Pz89ra2ggICM/Pz/j4+DMzMwAAAO/v72FhYWNjYxAQEISEhD8/P5eXly4uLrm5uZKSkjw8PO7u7m5ubmdnZ6CgoExMTLCwsBQUFNfX19HR0cHBwVNTU11dXf39/X5+fjs7O09PT/v7+////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA1kALAAAAAAUABQAAAetgFmCg1kAhIeIgwECA4mOggQFBoQHCI9ZAQkKhwsMDY8OD4gQERKOExQVhxYXGI8ZGogbHI8dHogfIAGOISIjJCUmJygpKh2PKywtLi8wMTIzNJc1Noc3ODmXiDo7PD3ahz4/QN/ggkFCCOTmWUNE3+uHRYhGR0iC8YMGRoQISUo6BuUTZGLJIAVMmhxyguIJCRJQokiZQkVHlSq7Di1xsaKFRytXHGChUo6doEAAOw==",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "宏儒碩學",
+          "reading": "ㄏㄨㄥˊ ㄖㄨˊ ㄕㄨㄛˋ ㄒㄩㄝˊ",
+          "field": "q",
+          "text": "明．金幼孜〈送&f2d9e_.gif;&f04fb_.gif;嘉&f2fe4_.gif;閩中序〉：「予友太子少傅、工部尚書兼謹身殿大學士&f2d9e_.gif;公，以宏儒碩學歷事太宗、仁宗，逮今上皇帝，蓋三十年于兹矣。」",
+          "position": 1
+        }
+      ]
+    },
+    {
+      "marker": "&f16ad_.gif;",
+      "text": "寄",
+      "variantIds": [
+        "A01034-001"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/f16ad_.gif",
+      "sha256": "f7021464aebdbb667416553b6c808078e8ef6fb3c9cbcf85fe7dcb5358b913e8",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZTAPDw8PPz8/Hx8VBQUNTU1Kenp7i4uD09Pdzc3FNTU3BwcG1tbUFBQR0dHS8vL8vLy2BgYLa2tnt7e/n5+d/f3+7u7hUVFaSkpHZ2dnJyclxcXJKSkuPj49DQ0FRUVGpqakdHR2lpaV1dXWxsbERERGNjY1paWvz8/MTExAgICKGhoXh4eIODg2RkZJubm93d3e/v78fHxxwcHNHR0VdXV9PT0zk5OZWVlXx8fICAgBgYGJCQkO3t7cXFxfr6+jAwMMDAwCYmJgkJCYmJiSAgIEtLSx4eHsnJyerq6p2dnc3NzeTk5CQkJOHh4aqqqhYWFhcXF/Ly8srKyv///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA1MALAAAAAAUABQAAAe/gFOCg4IAAYSIiYMCAwSKhAWJBgeJCAKDCQqamwsMm5sNDoIPEIgREhOIFA4VghYXiRgZgwAaGxyDHRUeHyAfmiEiCiMkJQMhjxQmJ4QoKSqPgysshC0uii8w2jAxMtszNNs1NjGCNzg56errOToK6TuEPIeEPT6CPxSKQEGfCkJD8OlLBGQAIiKD8u0zSIjIpSkKCRbZps0ILogDEQH5saOjxyMCFQVAgmhCEiVLmGSMNqiJkydQorBUJAUGokAAOw==",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "熏風",
+          "reading": "ㄒㄩㄣ ㄈㄥ",
+          "field": "q",
+          "text": "《石門文字禪．卷二．&f16ad_.gif;巽中》：「熏風度南枝，餘芳委紅綠。」",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "marker": "&f1825_.gif;",
+      "text": "將",
+      "variantIds": [
+        "A01063-004"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/f1825_.gif",
+      "sha256": "bc7836089b27ef74d62991c0bc6ed155b60ec1839b737fbb8865f007793e7a3b",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZnAPn5+dzc3M7Ozv39/UZGRo6Ojt/f34uLixoaGmRkZKCgoB0dHcLCwhAQENfX197e3sbGxqenp4ODg2FhYUxMTE9PT35+fre3t8vLy3BwcMjIyM3Nzdra2vz8/MzMzD09PcHBwWpqary8vNHR0efn52hoaPDw8Ht7e3FxcfHx8WBgYP7+/l9fX7S0tLu7u0VFRfb29jY2NvLy8uTk5BEREerq6jAwMIyMjKWlpTMzM4CAgAgICObm5ri4uO/v7yAgIOzs7FpaWqGhoff39/r6+ujo6FNTUw4ODmNjY1BQUOvr61tbWzo6OgcHB2lpabW1tdPT08TExIiIiIKCgjIyMkRERJ2dnTU1Na2trbKysoqKimJiYtvb25WVlampqQwMDMPDw+Xl5fv7+7q6ug0NDVhYWOnp6f///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA2cALAAAAAAUABQAAAfpgGeCg4SFZwCEAQIDggQFhgYHCAmMZwoLDIINDg8QERITFBUWFxiVChmDDWcaGxwcHYMeHyCCCiGqZyIjZyQlJoInKCm2KrkrLC1nLi8rMDEygwrGmoIzNDVnNhs3tYM4OTriO4M6PGc9PicYhAOI1YZnPxLxmrGGP0BBQmdDRIQNihjJQLDgESRJkjxQsoQJBYJN6v3wUcjJE3hQohCaWMiIB3hnpEwZxJEQFWJnVg2qYkVQSUFDruQaNAKLS4qDsmhRtSLeyzNbgGnCeYZLFy8RvqA8UwQMIRphCIkZQ6ZMPUFm4pEoFAgAOw==",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "半夜敲門心不驚",
+          "reading": "ㄅㄢˋ ㄧㄝˋ ㄑㄧㄠ ㄇㄣˊ ㄒㄧㄣ ㄅㄨˋ ㄐㄧㄥ",
+          "field": "q",
+          "text": "明．戚繼光《練兵實紀．卷九．&f470c_.gif;&f1825_.gif;》：「況平時任我令行禁止，做了好官，上司到日，刮目待我，又無人敢為指告，行動之間揚揚德色，所謂『半夜敲門心不驚』是也。」",
+          "position": 1
+        }
+      ]
+    },
+    {
+      "marker": "&f1834_.gif;",
+      "text": "將",
+      "variantIds": [
+        "A01063-020"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/f1834_.gif",
+      "sha256": "ce7efe6f10fc68f824045300ccee17c45f2406453504f72b83c06cd1c249f2a1",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAIABAAAAAP///yH5BAHoAwEALAAAAAAUABQAAAI+jI+pCMC+2IOhLVqbtoZCfoDdKGaKhYVp56zl+ahRW66ZzXJadW/+CLwkPLJQhFdECiVB2Oy0G0ahM9xxUQAAOw==",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "衝犯",
+          "reading": "ㄔㄨㄥ ㄈㄢˋ",
+          "field": "f",
+          "text": "術數用語。指因時辰、五行、生肖等不合而招致凶災。宋．洪邁《夷堅支志癸．卷四．鄭百三妻》：「今年九梁煞在門，切不可移門換戶。大忌百二十日，小忌六十日，未易過得。若衝犯，必有年命衰謝之人當之，幸勿忽。」《地理新書．卷六．五音三十八&f1834_.gif;吉凶》：「三十八將各有所主，若風水衝犯，或其地陷下，各損其類，大凶。」也作「沖犯」。",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "marker": "&f2bd4_.gif;",
+      "text": "枕",
+      "variantIds": [
+        "A01874-004"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/f2bd4_.gif",
+      "sha256": "fceeecc6d1b0b0648b6cc5744295d1b5f9ab9d604fddd64dba89793b124d6828",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZcAOzs7P39/fj4+AEBAWpqavf39wMDA2FhYQoKCgAAAPz8/BAQELS0tPX19dLS0sjIyLu7u8bGxuPj41NTU3BwcGxsbAYGBmZmZhEREUtLS6mpqVVVVRMTEycnJ/b29qCgoGVlZdTU1P7+/tnZ2TExMfr6+l5eXre3t8/Pz+rq6iUlJWtrayYmJgsLC35+fnZ2domJiY2NjbW1tfDw8HJyckFBQXl5eVBQUAQEBH9/f1FRUeLi4sXFxSEhIYuLi3p6etPT0/Pz81ZWVt3d3WhoaBsbG1tbW6ysrKqqqldXV56eni8vL+3t7ZSUlGdnZ3V1da6urkdHR4yMjGlpaYaGhrm5ucHBwb29vXx8fHt7e6Ojo/T09P///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA1wALAAAAAAUABQAAAfjgFyCXACDgwEChoqCAwSKBQYHi4YIkwkKk4MLk5WZgpsMDQ4Pn4YQEVwSExQVFhcYGRobFBQItLQcHR6DHwmDICFcIhyDIyQlhiYJJ1woGAVcKSqDKw6GCiwtLi8wMYIhJDIzIqiGMjQLIjU2gzI3ODmTOjubPD2DPj/1mINA7JtcggwSwmDTECKDRKxowAXgoBJFggA0ckRQhGANFSFJkpGLkhWLHHIJsIQUQA9MmigSGcNJqUFPVg6CEgVaR0EZVgYRIWWKTS4IqHz4QANHFUMLUuSwougKFlpZtGwxhMLTokAAOw==",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "安枕",
+          "reading": "ㄢ ㄓㄣˇ",
+          "field": "q",
+          "text": "宋．陸游〈&f2bd4_.gif;上〉詩：「病叟少安枕，驚禽無穩棲。」",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "marker": "&f2d9e_.gif;",
+      "text": "楊",
+      "variantIds": [
+        "A01982-002"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/f2d9e_.gif",
+      "sha256": "d99fd4d3478cfbfa7d6b3a9353aa9ce4ef6e09bdf79a3810c5ad1a8b7dbe7bc5",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZvAPHx8fv7+6CgoAwMDMPDw2lpabq6usDAwJeXl2BgYPf39ysrK6WlpbCwsG5ubkJCQvb29jAwMO/v73BwcPn5+YODg+bm5lJSUi0tLSQkJFFRUUZGRiwsLPDw8AMDA9/f39vb29DQ0LGxsQgICFhYWERERNPT02xsbGtrayIiImVlZWNjY0xMTDo6OhoaGs7Ozk9PT7a2tkFBQfz8/H5+fvj4+DIyMpycnPr6+p+fn6qqqh0dHbm5uXR0dHd3d6amppiYmKysrEpKSnl5eScnJw4ODmZmZl1dXTc3N76+vmpqaoWFhcvLy97e3o6Ojru7uy4uLj09PcrKyurq6k5OTqmpqcjIyBgYGO7u7v7+/m9vb0VFReXl5R4eHs/Pz21tbYCAgKSkpFlZWVZWVunp6YeHh3p6euHh4YuLi5mZmbS0tKGhofT09DU1NY+Pj////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA28ALAAAAAAUABQAAAf/gG+CAAGChoeIhwIDBIYFBgeRBwgJCogCCYcLDA2dDQ4PEJeZhhESihOJmBQVp6aohhYXCRgZGhEFb7gTvBMbqYgcpIKvhgLAhh0eCx+lp8YTICGGIiMkJSYnKCkqK70sLQsuL4IFMAkxMjOCKzSJhjU2Nwk4OYI6OzySkT0+gj9AMBkKIqTBECINEBQJcsGIoCMUBCqgUSFADSRJ3ihZ8iaBjjdJmLwR2MTCGwownLx5AsVSFCmKhk2hUuWNFQ7N3lzBEvNNFh1aQLxpsIWLICxdRp308mbKFzA4DIURc2mMIDJlzJwRxANNGhdqEK3ZIsgKG0Rn2rhJJKHJu7eBAQAAOw==",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "宏儒碩學",
+          "reading": "ㄏㄨㄥˊ ㄖㄨˊ ㄕㄨㄛˋ ㄒㄩㄝˊ",
+          "field": "q",
+          "text": "明．金幼孜〈送&f2d9e_.gif;&f04fb_.gif;嘉&f2fe4_.gif;閩中序〉：「予友太子少傅、工部尚書兼謹身殿大學士&f2d9e_.gif;公，以宏儒碩學歷事太宗、仁宗，逮今上皇帝，蓋三十年于兹矣。」",
+          "position": 0
+        },
+        {
+          "lang": "a",
+          "title": "宏儒碩學",
+          "reading": "ㄏㄨㄥˊ ㄖㄨˊ ㄕㄨㄛˋ ㄒㄩㄝˊ",
+          "field": "q",
+          "text": "明．金幼孜〈送&f2d9e_.gif;&f04fb_.gif;嘉&f2fe4_.gif;閩中序〉：「予友太子少傅、工部尚書兼謹身殿大學士&f2d9e_.gif;公，以宏儒碩學歷事太宗、仁宗，逮今上皇帝，蓋三十年于兹矣。」",
+          "position": 3
+        }
+      ]
+    },
+    {
+      "marker": "&f2fe4_.gif;",
+      "text": "歸",
+      "variantIds": [
+        "A02075-064"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/f2fe4_.gif",
+      "sha256": "b3f2ad64d655f75a78b1e47bcbe596bb2747e0b1d91cff9654536613a3f04259",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZbANjY2K2tre/v766urqqqqufn56+vr8DAwL+/vzg4OKurq9XV1SAgIICAgFFRUfv7+6ioqLCwsBYWFre3t9/f30BAQHBwcPz8/I+Pj2dnZw4ODiQkJJCQkD8/P3d3d+Xl5evr62NjY7S0tOjo6NTU1Orq6vf39/n5+RwcHB8fH2JiYllZWTMzM+zs7KCgoODg4ERERA8PD5WVlfb29mVlZX5+fhAQENfX15iYmBISEgcHBxkZGWRkZIyMjM/Pz9DQ0NnZ2f39/dHR0S4uLp2dnW5ublNTU3FxcSMjI/T09Dk5OeLi4gUFBS8vL3V1dcHBwbi4uMvLy1RUVAYGBpubm7Gxse7u7uTk5M7OzhQUFOHh4f///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA1sALAAAAAAUABQAAAfogFuCg4SFhgABAooDBFsFBgeRBwgJCoMLDA2aCQ5bDxARoaESE4MUFYMWEYIXhQyEp6mrWxgZFrcWGrAbHL0dHoaCr6YJFMYUH1sgIbi3GiKmqIIjJFsAJYrZAiYnghQouAkpFyqa5porLC1bsYINLi8w2THZKzIz7NJb7zQ1JYI2BN04EG1QAxzdctzScWsHD1PgcPUASHFLBR8Ft/wAMijgFo8VfmQMsqLax4ohBwkZQqSIkSNIkpz8iE+JyC1LmDRx8qTVECgzPNqIImUKiEFUCr24cKEKQCtXsASbuiWLFqpUBRgKBAA7",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "宏儒碩學",
+          "reading": "ㄏㄨㄥˊ ㄖㄨˊ ㄕㄨㄛˋ ㄒㄩㄝˊ",
+          "field": "q",
+          "text": "明．金幼孜〈送&f2d9e_.gif;&f04fb_.gif;嘉&f2fe4_.gif;閩中序〉：「予友太子少傅、工部尚書兼謹身殿大學士&f2d9e_.gif;公，以宏儒碩學歷事太宗、仁宗，逮今上皇帝，蓋三十年于兹矣。」",
+          "position": 2
+        }
+      ]
+    },
+    {
+      "marker": "&f4037_.gif;",
+      "text": "碑",
+      "variantIds": [
+        "A02849-010"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/f4037_.gif",
+      "sha256": "7fdff07d6a75a0dc4465e7b77baadd9e7461afa87ef46803757ae0d3fb76b9e1",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZIAP39/dzc3K6urm1tbbCwsKioqJ2dnSUlJaSkpOjo6FJSUm5ubmdnZ2hoaHBwcDExMREREaysrCAgIMPDw9DQ0A0NDQgICMjIyGFhYaCgoO/v7xAQEC4uLtvb2/Dw8GlpaQcHB6urq3R0dFhYWMzMzL6+vvb29gwMDEZGRg4ODuDg4A8PD6qqqhQUFBISEnh4eICAgAICAmtra93d3cvLy7y8vL+/v/n5+erq6u3t7Zubm6+vrwsLC1ZWViIiIsHBwcDAwOXl5VdXV6Kioqenp9bW1gMDA/Pz8////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA0gALAAAAAAUABQAAAfIgEiCg4SFggCGggECSAMCBJAEBQYHCEgJCgsMDQ4PEBESExQUFaMUFheEGBmEEhqCG4OxhBwdra9Is7mEHgeFEh8ODiDCDrpIISK/uLrHIySCJa+usLKDJicowikOSBIqGhor4Rq6LC2s3q8uLzAwFu4wMYMNMunUM9aCNII1Ng73cOlDcgMHEhNIAAqSkEPHjkg8IvXwEUCQQnU/gGgEcmKjxiAWAxY6RqiBSEIkBwnR5gDFkJGJkBApEhOJkZo4jRzBGVOFoUAAOw==",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "彰揚",
+          "reading": "ㄓㄤ ㄧㄤˊ",
+          "field": "q",
+          "text": "唐．杜牧〈進撰故江西韋大夫遺愛&f4037_.gif;文表〉：「緬韋丹巳效之績，慰江西去思之心，特與彰揚，創為碑紀。」",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "marker": "&f446a_.gif;",
+      "text": "策",
+      "variantIds": [
+        "A02998-001"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/f446a_.gif",
+      "sha256": "88ffd141febb851b1078f19144fef2d6bbd1c1a77d8883bc2367e86d873c9769",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZsAP7+/s/Pz+Tk5L+/vw0NDa+vr/n5+SwsLFFRUfz8/E9PT35+ftDQ0MfHxycnJ5KSkqWlpSgoKFtbW1NTU/X19bCwsEtLS6CgoKKioujo6Ds7O5+fn5qamuXl5UZGRvLy8vv7+3t7e7a2tvHx8WhoaOPj4+bm5mdnZ8PDw+3t7W9vb+rq6jk5OZycnImJiezs7BgYGN7e3vDw8Nvb29zc3HBwcO/v79fX183Nzby8vKSkpGtrazExMT8/PxUVFQYGBrS0tPPz8+7u7mlpaYeHh5WVlbq6unV1dYWFhXZ2doCAgFpaWvb29pCQkHx8fEhISDMzMwcHBxEREXd3d3R0dPj4+JaWlh0dHU1NTTU1NZSUlMvLy0FBQYiIiPr6+n9/fyYmJpGRkWJiYunp6dHR0VBQUAgICIyMjNnZ2bKysr29vc7Ozv///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA2wALAAAAAAUABQAAAf7gGyCAAGChoICAIeLAwQFggaDBwiGCQmHCgsMDA0OD2wQEQGbDBITFIIVFhesrBgZGhscrawdbB0eHyAhIoIjJCVsJicohykqK4IgLBdsLS4fgi8wMYYykYYzNGw1EzaGNzg5hjo7NefoPD3o5z4/QIJBQjb09UNE9fnYgkVGpKVH/iFJcumQkiW0PCBs5cECk0VKmhyqIdFQjWaLnFQURHHip0U7nigZCSWKlCMjlUyhUmVRiWRsrFzBEkLCtkU4QRzJUoLiCixaQOA0tIVLFy/cJCb4AibMt0M4xCQZY3EjmTJmLJxZYaLLhWgTiSxCMyXNUENq1pxlEwgAOw==",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "熏風",
+          "reading": "ㄒㄩㄣ ㄈㄥ",
+          "field": "q",
+          "text": "南朝陳．徐陵〈陳文帝哀&f446a_.gif;文〉：「若水傳帝，熏風御民；重光所集，世載於陳。」",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "marker": "&f470c_.gif;",
+      "text": "練",
+      "variantIds": [
+        "A03148-001"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/f470c_.gif",
+      "sha256": "fe48391977783a20f0f6c7289792285c082c0e46832923dcbcfc334238567095",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZ0APv7+/b29vX19fPz87Kysh0dHbe3t9DQ0AYGBqenp0pKSnh4eOjo6EBAQNbW1uXl5dHR0SYmJvf393Z2dl9fX3BwcFtbWxwcHCUlJSoqKsTExNra2lhYWOHh4f39/crKynx8fGxsbEZGRsnJyY2Njfz8/GhoaPT09Obm5r+/vxcXF+Tk5G9vb1FRURAQEM3Nzd3d3QoKCiAgIJiYmMDAwGBgYJycnLCwsFVVVaCgoIKCgigoKEtLS6ampqmpqTQ0NPn5+erq6uDg4P7+/hgYGImJiVxcXDc3N1RUVBYWFkxMTJ2dne3t7aSkpJ6eno+Pjx4eHu/v79PT07u7u6ioqKGhoWdnZ9jY2IeHh7q6ullZWfr6+mlpaY6Ojufn5zIyMtnZ2W1tbcjIyEdHR/j4+E1NTZqamnl5eaqqqnNzc0NDQ5+fn+Li4peXl7y8vAcHB9/f39fX15GRkSMjI////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA3QALAAAAAAUABQAAAf/gHSCAAGChoICA4eLBAUGi3QHCAmQggoLDJAHDYYOD4YQERKGExQVFRYXpxUYGZl0Fhp0GxwdHoablR8ggiEiI3QEgrl0DyQldAAmJygpKiuCFyyoqhUtLi90MDERFTIzhjLDnHQ0NYY2dDc4hzI5OTo77wvnhis8Jz0CgjIHBz4//NmoRwdIjSB0hOAYQofIOEE02NEpUWFGESMmjtygE6OCiR8uQlRAokAQkCRKljCh06QIHSd0nkC58IROFCmGpgjyQIWhoAEyqjSwcuUQkBMDsADJomWLIC5dNnn5AsZQgDBbxIwhU6YKHTNnInGiQaSnIDRp6KhZI4VNmyUPIem4cZHGqYA3EgwcoAMnDq4vhlYaklNp2JzCiOlsybYoEAA7",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "半夜敲門心不驚",
+          "reading": "ㄅㄢˋ ㄧㄝˋ ㄑㄧㄠ ㄇㄣˊ ㄒㄧㄣ ㄅㄨˋ ㄐㄧㄥ",
+          "field": "q",
+          "text": "明．戚繼光《練兵實紀．卷九．&f470c_.gif;&f1825_.gif;》：「況平時任我令行禁止，做了好官，上司到日，刮目待我，又無人敢為指告，行動之間揚揚德色，所謂『半夜敲門心不驚』是也。」",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "marker": "&f50fc_.gif;",
+      "text": "葉",
+      "variantIds": [
+        "A03525-009"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/f50fc_.gif",
+      "sha256": "c7065618f0675ee8ddaae8322e387df465f173c423ba9ba1e5cb2853bd9389c6",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZxAOrq6vn5+eXl5f39/Tk5OWdnZ8TExDo6OkpKSs/Pz7m5uXBwcH19fYCAgCcnJ19fX1xcXAAAAIWFhdra2m9vbxEREXFxcTIyMg4ODsjIyPf39+jo6O/v721tbYmJifX19f7+/ufn5w8PD/r6+sLCwsvLy/Ly8pCQkDAwMHl5edvb262trRAQEHx8fN/f3yEhIeHh4fHx8c7Ozru7u8DAwAwMDGBgYGxsbKioqCQkJH5+fhsbG9LS0tzc3KCgoKysrLCwsAsLC1hYWGNjY5qamgkJCS8vL/b29kRERFJSUkFBQdjY2B0dHdfX19nZ2Xh4eIKCguzs7E9PT5aWlnNzczQ0NFRUVIqKilZWVoaGhqSkpNTU1EVFRV1dXe7u7j4+Pvv7+7+/v1lZWWVlZdDQ0Ht7e2hoaBwcHLGxsb6+vqOjo/Pz84GBgeTk5NXV1ePj49bW1v///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA3EALAAAAAAUABQAAAf4gHGCggABg4MCA4eLcQQFcQaHBwhxAAmDCgsMDQ4PEBESExQNFRYNFxgZghobHBwdHq4fIAIhIq6uI4wkJYsmJ4yLKCmCDQgqcSoIK8GCLCGCDC2CLi8wcTGDMjM0NDXdNDY33Tg5NDo7PII9Pj9AQUDxQkPxRC/xQDKMLIMNwHEuUDQTVKTfPxdGBh6JYKMhkiQNIShR1WxJPyZNFoFY5QSXxydQPHKIImVKnAFUdDRYubJKhBpWWMr8wAjElRxYstjQsnFgnC1cunhpcAWEhy8/wAQLI2YMmWJlBMEwc0ZMFjSC0uhQs+YQmwWH2kA54MbnGzgDAwEAOw==",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "捎",
+          "reading": "ㄕㄠˋ",
+          "field": "q",
+          "text": "宋．葛天民〈荷&f50fc_.gif;浦中〉詩：「急雨捎荷分外奇，珠璣狼籍錦紛披。」",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "marker": "&f65b0_.gif;",
+      "text": "關",
+      "variantIds": [
+        "A04398-004"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/f65b0_.gif",
+      "sha256": "df2869f83f17c222ac73246432a583b7c3539f9e942054513fce250ff2da8d4b",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZmAIiIiLCwsMDAwFJSUpqammtra7a2tjg4OMfHx3BwcG5ubiEhIZSUlAsLCxQUFMPDw9/f3zAwMHh4eCQkJPn5+QwMDKioqNnZ2enp6YKCgtDQ0L29vczMzF1dXeLi4u3t7VRUVKCgoFdXV2FhYf7+/nR0dENDQ+zs7MXFxUhISH5+ftXV1VhYWPv7+z4+Pv39/SUlJVtbW1paWjU1NU1NTS4uLmZmZrS0tLu7u2dnZ+/v76Wlpa+vr/j4+IWFhfz8/I2NjUVFRZiYmIODgygoKH9/f3V1dURERKOjo9PT05CQkPT09KqqqsjIyBwcHNHR0SsrK+rq6rW1tXp6eoCAgFxcXBUVFWJiYvLy8uTk5PHx8WBgYGVlZZ+fn97e3nNzczY2Nl9fX6SkpNLS0tTU1Dw8PP///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA2YALAAAAAAUABQAAAf/gGaCg4SFhgABAooCAwSCBYsCBgcIggkKAZkBCwyCDZoBBA4PlpiaCxCeoAQRgwkSkROpFBWRFq2loAsXZhifmqyuGRoaGxwdHmYfIAjEGga4ZgkhgiIjJIMlJieCENHTZigJJCkqZissLS4FZt6uIS8wMQcyL2YzNDU23d/UNzg5dOwwwyNAjh4+frizFIIEkAMAVAQRMoRIiSIxjCyURu0Ikg03kijJgWOJmRNMNoKjYKaJkyfVoHyI0q6flClUqhChwjOCiCJWrqgMgSWLDgVDdCiVsUOplqGCPNT4MGhLgEEbuYRo0SWGF0JbmJiR8iUGmEFhxDQZY8gCGUE9C8oMFNTCnqG7gwIBADs=",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "瘜肉",
+          "reading": "ㄒㄧˊ ㄖㄡˋ",
+          "field": "f",
+          "text": "即瘜。一種因黏膜異常而形成的突起物。多發生在鼻腔或腸道內。病因不明，有遺傳性和非遺傳性之分。段注本《說文解字．疒部》：「瘜，寄肉也。」清．段玉裁．注：「息肉即瘜肉。」《黃帝素問靈樞經．卷九．水脹》：「氣不得榮，因有所繫，癖而內著，惡氣乃起，瘜肉乃生。」明．唐順之〈山海&f65b0_.gif;陳職方邀登觀海亭作〉詩其二：「鴟蹲蛆食安可長，瘜肉不剪成懸疣。」也作「息肉」。",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "marker": "&f68d1_.gif;",
+      "text": "靖",
+      "variantIds": [
+        "A04500-001"
+      ],
+      "source": "https://dict.revised.moe.edu.tw/char/f68d1_.gif",
+      "sha256": "809413586127d5251f4f2d28bdc40584e2f4e7857ff829a9637e8491a64577a2",
+      "image": "data:image/gif;base64,R0lGODlhFAAUAOZlAO/v7+Pj48bGxrGxscrKygcHB56enl5eXrq6utDQ0EBAQP7+/nx8fNLS0rm5uSwsLPT09Pz8/JOTk2dnZ3BwcFtbWxwcHGtra1BQUGBgYP39/erq6o2NjaCgoJCQkB0dHTc3N0ZGRvLy8sHBwfHx8YeHh7i4uKmpqRcXF4WFhff39319fW9vb2pqagYGBjIyMvr6+tHR0bW1tcDAwOfn5+np6YaGhqKiom1tbdnZ2d/f37a2tjg4OF1dXfn5+WRkZH9/f5ubm8LCwomJieHh4VRUVMnJycTExD8/P0xMTAoKCjMzM/b29j09PbCwsICAgIuLi9PT0+jo6GhoaL6+vqSkpPv7+6Ojo2VlZdfX11hYWHh4ePPz8ygoKA8PD9bW1k5OToiIiEhISBISEvDw8P///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAHoA2UALAAAAAAUABQAAAf/gGWCg4SCAAGFgwIDiYIEBQaNZQcIjQkKggsMDYQOD2UQERITFBQVFqUXGBkaGxwdHh8dICEig5eCIySDJSYJCScoKSorLKaoLS4vMIIxMoIzLzRlIhFluIIRC4I1NoI3ODk5OuQ7POQ6FT0+gj+CQEFCQx709fZEgkWCFUaCR9uEAsQghEQQDwj7MFBokaTUCyXTBC1hUqbJoAxOyujAVOYJFEIKokiZcjHjRkFPPIAcQKWKFRNlMGrkmBLkFQ5TsGSJqeXJFgxPnihQWYaLiRddFFQSJJNQzTIBvGz5UuhARqdEywxMBOaqijA3xEiQNIgHI0EwJIzJQdYfGUIwBGwJCgQAOw==",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "聚蚊成雷",
+          "reading": "ㄐㄩˋ ㄨㄣˊ ㄔㄥˊ ㄌㄟˊ",
+          "field": "q",
+          "text": "《漢書．卷五三．景十三王傳．中山&f68d1_.gif;王劉勝》：「夫眾喣漂山，聚蚊成雷，朋黨執虎，十夫橈椎。是以文王拘於牖里，孔子阨於陳、蔡。」",
+          "position": 0
+        }
+      ]
+    }
+  ]
+}
