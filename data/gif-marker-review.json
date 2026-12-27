@@ -1,0 +1,613 @@
+{
+  "version": 1,
+  "status": "pending-review",
+  "inventorySha256": "503484ed8d7e2ee6f5ad41eaea46f94969ffce3769ad46cdf36e784dd2e94cab",
+  "imageArchive": {
+    "url": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/download/dict_revised_pic_2015_20260929.zip",
+    "sha256": "3450df1bd03fe2dee7185be666a27bf9fbc969ef58e6a5df4a9cb34c6c3225db"
+  },
+  "variantIndex": {
+    "url": "https://github.com/kcwu/moedict-variants/blob/cffa200b1e9d720cfb0b9eef01102ec2109586ee/list.txt",
+    "sha256": "3f065250df7fdeaf274cd207727c41aef0a537367a785cfe11f1bc112d661a7d"
+  },
+  "variantQuery": "https://dict.variants.moe.edu.tw/search.jsp?ID=7&WORD={id}&WORD=",
+  "references": {
+    "long": {
+      "title": "陸游《劍南詩稿》卷二十二，柏克萊藏本，第 29 幅",
+      "url": "https://digicoll.lib.berkeley.edu/record/73585/files/000000000535411600_1B022.pdf#page=29"
+    },
+    "du": {
+      "title": "度正《性善堂稿》卷十四，1a、2a",
+      "url": "https://www.kanripo.org/text/KR4d0294/014"
+    },
+    "cheng": {
+      "title": "蘇軾《東坡全集》卷八十一",
+      "url": "https://zh.wikisource.org/wiki/東坡全集_(四庫全書本)/卷081"
+    },
+    "cheng2": {
+      "title": "〈答程彜仲推官二首〉之二",
+      "url": "https://zh.wikisource.org/wiki/答程彜仲推官二首（之二）"
+    },
+    "dong": {
+      "title": "趙希鵠《洞天清録》四庫本",
+      "url": "https://zh.wikisource.org/wiki/洞天清録_(四庫全書本)"
+    },
+    "chen": {
+      "title": "陳淵《黙堂集》卷十一",
+      "url": "https://zh.wikisource.org/wiki/黙堂集_(四庫全書本)/卷11"
+    },
+    "sus": {
+      "title": "蘇軾《東坡全集》卷七十二，16b、17a",
+      "url": "https://www.kanripo.org/text/KR4d0076/072"
+    },
+    "jin": {
+      "title": "金幼孜《金文靖集》卷七，9b、10a",
+      "url": "https://www.kanripo.org/text/KR4e0094/007"
+    },
+    "hui": {
+      "title": "惠洪《石門文字禪》卷二，嘉興藏本",
+      "url": "https://eluc.app/read/J23nB135/2#t38"
+    },
+    "qi": {
+      "title": "戚繼光《練兵實紀》卷九，內閣文庫，第 20 幅",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/NAJDA-299-0260_練兵実紀4.pdf#page=20"
+    },
+    "dili": {
+      "title": "《重校正地理新書》金刊本，國圖 06509，第 115 幅",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/NCL-06509_重校正地理新書.pdf/page115-1280px-NCL-06509_重校正地理新書.pdf.jpg"
+    },
+    "pill": {
+      "title": "陸游《劍南詩稿》卷五十七",
+      "url": "https://www.shidianguji.com/zh/book/HY7116/chapter/1ksj2wulrsd1c"
+    },
+    "mu": {
+      "title": "杜牧〈進撰故江西韋大夫遺愛碑文表〉",
+      "url": "https://zh.wikisource.org/wiki/進撰故江西韋大夫遺愛碑文表"
+    },
+    "xu1": {
+      "title": "《徐孝穆集箋注》卷五",
+      "url": "https://zh.wikisource.org/wiki/徐孝穆集箋注_(四庫全書本)/卷5"
+    },
+    "xu2": {
+      "title": "《藝文類聚》卷十四",
+      "url": "https://zh.wikisource.org/wiki/藝文類聚/卷014"
+    },
+    "ge16": {
+      "title": "葛天民《江湖小集》卷六十七，16b",
+      "url": "https://c.sou-yun.com/kanripoimgs/KR4h0053/WYG1357/WYG1357-0526b.png"
+    },
+    "ge17": {
+      "title": "《江湖小集》卷六十七，17a",
+      "url": "https://c.sou-yun.com/kanripoimgs/KR4h0053/WYG1357/WYG1357-0526c.png"
+    },
+    "tang": {
+      "title": "唐順之《荊川先生文集》，第 7 幅",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/SSID-12401704_荊川先生文集_3.pdf/page7-960px-SSID-12401704_荊川先生文集_3.pdf.jpg"
+    },
+    "han": {
+      "title": "《漢書》卷五十三",
+      "url": "https://zh.wikisource.org/wiki/漢書/卷053#中山靖王勝"
+    }
+  },
+  "markers": [
+    {
+      "marker": "&024640008a_.gif;",
+      "candidate": "複",
+      "reading": "複",
+      "basis": "scan",
+      "gifSha256": "bbb768471bb9403f1bed112aa1ba389bb6c4b512e3b9f51989f93fb1363cf05e",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "苔紙",
+          "field": "q",
+          "ordinal": 1,
+          "excerpt": "鏡湖北則陂澤重&024640008a_.gif;抵海小舟縱所之或"
+        }
+      ],
+      "references": [
+        "long"
+      ],
+      "note": "長檔名不是碼位。原圖左旁是衣；卷二十二刻本在「陂澤重」與「抵海」間也刻「複」，同葉有「歸來寫苔紙」。另有轉錄作「復」。"
+    },
+    {
+      "marker": "&20a64_.gif;",
+      "candidate": "𠩤",
+      "reading": "原",
+      "basis": "encoded",
+      "gifSha256": "83ccb86be1230c7abfff83ad6ef1f7732d1ad5f3ff9b8f80a46f05c5dff78295",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "施予",
+          "field": "q",
+          "ordinal": 1,
+          "excerpt": "宋．度正〈故太&20a64_.gif;王夫人墓誌銘〉："
+        }
+      ],
+      "references": [
+        "du"
+      ],
+      "note": "字圖是厂下少筆的原。墓誌題作「故太原王夫人墓誌銘」，內文也有「性好施予」。太原是地名。",
+      "variants": [
+        {
+          "id": "A00461-001",
+          "head": "原",
+          "line": 4206
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa00461/001.jpg"
+    },
+    {
+      "marker": "&22471_.gif;",
+      "candidate": "𢑱",
+      "reading": "彝",
+      "basis": "encoded",
+      "gifSha256": "38e2322db403d3573a2a2d5917f17c9c5531ef7864ea12b1e31387861cdd7027",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "把飯叫饑",
+          "field": "q",
+          "ordinal": 1,
+          "excerpt": "宋．蘇軾〈答程&22471_.gif;仲推官書〉：「所"
+        },
+        {
+          "lang": "a",
+          "title": "撥蠟法",
+          "field": "f",
+          "ordinal": 1,
+          "excerpt": "洞天清錄．古鐘&22471_.gif;鼎器辨》。"
+        }
+      ],
+      "references": [
+        "cheng",
+        "cheng2",
+        "dong"
+      ],
+      "note": "兩處同圖。人名見「答程彛仲推官二首」，器物見「古鐘鼎彛器辨」。現行異體字典以「彞」收字，舊字表作「彝」。器物篇名的「鼎」位置和辭典不同，這次不調序。",
+      "variants": [
+        {
+          "id": "A01266-024",
+          "head": "彞",
+          "line": 12065
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa01266/024.jpg"
+    },
+    {
+      "marker": "&3898_.gif;",
+      "candidate": "㢘",
+      "reading": "廉",
+      "basis": "encoded",
+      "gifSha256": "a3bf6194b3abb1057d5903c0a5ccd9f518b240e13c6c1da4f3fc5c0c2bea506d",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "咳唾成珠",
+          "field": "f",
+          "ordinal": 1,
+          "excerpt": "宋．陳淵〈賀楊&3898_.gif;訪轉官〉：「恭惟"
+        }
+      ],
+      "references": [
+        "chen"
+      ],
+      "note": "原圖广下有四點。陳淵篇題作「賀楊亷訪轉官」，廉訪是官稱。原典作「久矣」，辭典作「久已」，不連帶更正。",
+      "variants": [
+        {
+          "id": "A01222-001",
+          "head": "廉",
+          "line": 11536
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa01222/001.jpg"
+    },
+    {
+      "marker": "&f021a_.gif;",
+      "candidate": "侍",
+      "reading": "侍",
+      "basis": "normalized",
+      "gifSha256": "6bc57edd81b3f0bcab778df0df5ff29b9016e3bd60fb6df7c93fc9f23f258afc",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "施予",
+          "field": "q",
+          "ordinal": 1,
+          "excerpt": "宋．蘇軾〈上劉&f021a_.gif;讀書〉：「非有君"
+        }
+      ],
+      "references": [
+        "sus"
+      ],
+      "note": "劉是姓，侍讀是官名。異體圖的寺旁上部作土。四庫本題「上劉侍讀書」，正文「施與」與辭典「施予」有別。",
+      "variants": [
+        {
+          "id": "A00132-001",
+          "head": "侍",
+          "line": 973
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa00132/001.jpg"
+    },
+    {
+      "marker": "&f04fb_.gif;",
+      "candidate": "𠃔",
+      "reading": "允",
+      "basis": "transcription",
+      "gifSha256": "99f59298e7fcce9c79a8f134109a06353558c90de3d21fb0dd625519c935a46c",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "宏儒碩學",
+          "field": "q",
+          "ordinal": 1,
+          "excerpt": "．金幼孜〈送&f2d9e_.gif;&f04fb_.gif;嘉&f2fe4_.gif;閩中序〉：「"
+        }
+      ],
+      "references": [
+        "jin"
+      ],
+      "note": "金幼孜原序稱「允嘉公之季子也」。教育部研訂說明指厶與儿連筆，明列「𠃔」。這是有文字根據的轉寫，不等於私用碼本身。",
+      "variants": [
+        {
+          "id": "A00265-002",
+          "head": "允",
+          "line": 2050
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa00265/002.jpg"
+    },
+    {
+      "marker": "&f16ad_.gif;",
+      "candidate": "寄",
+      "reading": "寄",
+      "basis": "normalized",
+      "gifSha256": "f7021464aebdbb667416553b6c808078e8ef6fb3c9cbcf85fe7dcb5358b913e8",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "熏風",
+          "field": "q",
+          "ordinal": 1,
+          "excerpt": "文字禪．卷二．&f16ad_.gif;巽中》：「熏風度"
+        }
+      ],
+      "references": [
+        "hui"
+      ],
+      "note": "同卷有相鄰的〈贈巽中〉和〈寄巽中〉。「熏風度南枝」是後一首的首句，所以讀「寄」。",
+      "variants": [
+        {
+          "id": "A01034-001",
+          "head": "寄",
+          "line": 9383
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa01034/001.jpg"
+    },
+    {
+      "marker": "&f1825_.gif;",
+      "candidate": "將",
+      "reading": "將",
+      "basis": "normalized",
+      "gifSha256": "bc7836089b27ef74d62991c0bc6ed155b60ec1839b737fbb8865f007793e7a3b",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "半夜敲門心不驚",
+          "field": "q",
+          "ordinal": 1,
+          "excerpt": "實紀．卷九．&f470c_.gif;&f1825_.gif;》：「況平時任我"
+        }
+      ],
+      "references": [
+        "qi"
+      ],
+      "note": "卷九篇題為「練將第九」。這張圖左旁作爿，與「衝犯」的省筆圖不同；兩者均歸「將」。",
+      "variants": [
+        {
+          "id": "A01063-004",
+          "head": "將",
+          "line": 9896
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa01063/004.jpg"
+    },
+    {
+      "marker": "&f1834_.gif;",
+      "candidate": "將",
+      "reading": "將",
+      "basis": "normalized",
+      "gifSha256": "ce7efe6f10fc68f824045300ccee17c45f2406453504f72b83c06cd1c249f2a1",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "衝犯",
+          "field": "f",
+          "ordinal": 1,
+          "excerpt": "六．五音三十八&f1834_.gif;吉凶》：「三十八"
+        }
+      ],
+      "references": [
+        "dili"
+      ],
+      "note": "國圖金刊本右頁題「五音三十八將吉凶」，下文接「三十八將各有所主」。左旁省筆，與「練將」分作兩個字號。",
+      "variants": [
+        {
+          "id": "A01063-020",
+          "head": "將",
+          "line": 9911
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa01063/020.jpg"
+    },
+    {
+      "marker": "&f2bd4_.gif;",
+      "candidate": "枕",
+      "reading": "枕",
+      "basis": "normalized",
+      "gifSha256": "fceeecc6d1b0b0648b6cc5744295d1b5f9ab9d604fddd64dba89793b124d6828",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "安枕",
+          "field": "q",
+          "ordinal": 1,
+          "excerpt": "宋．陸游〈&f2bd4_.gif;上〉詩：「病叟少"
+        }
+      ],
+      "references": [
+        "pill"
+      ],
+      "note": "〈枕上〉首句「病叟少安枕」再現同字。原圖從木，右旁筆畫和正字略異。",
+      "variants": [
+        {
+          "id": "A01874-004",
+          "head": "枕",
+          "line": 17823
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa01874/004.jpg"
+    },
+    {
+      "marker": "&f2d9e_.gif;",
+      "candidate": "楊",
+      "reading": "楊",
+      "basis": "normalized",
+      "gifSha256": "d99fd4d3478cfbfa7d6b3a9353aa9ce4ef6e09bdf79a3810c5ad1a8b7dbe7bc5",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "宏儒碩學",
+          "field": "q",
+          "ordinal": 1,
+          "excerpt": "明．金幼孜〈送&f2d9e_.gif;&f04fb_.gif;嘉&f2fe4_.gif;閩中序〉："
+        },
+        {
+          "lang": "a",
+          "title": "宏儒碩學",
+          "field": "q",
+          "ordinal": 2,
+          "excerpt": "兼謹身殿大學士&f2d9e_.gif;公，以宏儒碩學歷"
+        }
+      ],
+      "references": [
+        "jin"
+      ],
+      "note": "原序題「送楊允嘉歸閩中序」，同葉又有「大學士楊公」。同一引文兩次都要補。原圖右上「日」的底橫向外延伸。",
+      "variants": [
+        {
+          "id": "A01982-002",
+          "head": "楊",
+          "line": 18618
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa01982/002.jpg"
+    },
+    {
+      "marker": "&f2fe4_.gif;",
+      "candidate": "歸",
+      "reading": "歸",
+      "basis": "normalized",
+      "gifSha256": "b3f2ad64d655f75a78b1e47bcbe596bb2747e0b1d91cff9654536613a3f04259",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "宏儒碩學",
+          "field": "q",
+          "ordinal": 1,
+          "excerpt": "幼孜〈送&f2d9e_.gif;&f04fb_.gif;嘉&f2fe4_.gif;閩中序〉：「予友"
+        }
+      ],
+      "references": [
+        "jin"
+      ],
+      "note": "原題為「送楊允嘉歸閩中序」。原圖左從阜，右旁作帚，是「歸」的異體。",
+      "variants": [
+        {
+          "id": "A02075-064",
+          "head": "歸",
+          "line": 19494
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa02075/064.jpg"
+    },
+    {
+      "marker": "&f4037_.gif;",
+      "candidate": "碑",
+      "reading": "碑",
+      "basis": "normalized",
+      "gifSha256": "7fdff07d6a75a0dc4465e7b77baadd9e7461afa87ef46803757ae0d3fb76b9e1",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "彰揚",
+          "field": "q",
+          "ordinal": 1,
+          "excerpt": "江西韋大夫遺愛&f4037_.gif;文表〉：「緬韋丹"
+        }
+      ],
+      "references": [
+        "mu"
+      ],
+      "note": "杜牧表題有「遺愛碑文」，文內又有「創為碑紀」。原圖石旁，右半比「卑」少筆。",
+      "variants": [
+        {
+          "id": "A02849-010",
+          "head": "碑",
+          "line": 26317
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa02849/010.jpg"
+    },
+    {
+      "marker": "&f446a_.gif;",
+      "candidate": "䇿",
+      "reading": "策",
+      "basis": "transcription",
+      "gifSha256": "88ffd141febb851b1078f19144fef2d6bbd1c1a77d8883bc2367e86d873c9769",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "熏風",
+          "field": "q",
+          "ordinal": 1,
+          "excerpt": "徐陵〈陳文帝哀&f446a_.gif;文〉：「若水傳帝"
+        }
+      ],
+      "references": [
+        "xu1",
+        "xu2"
+      ],
+      "note": "《徐孝穆集箋注》題作「陳文帝哀䇿文」，《藝文類聚》作「文帝哀策文」。圖下作「束」，與「䇿」相合；正字「策」下作「朿」。",
+      "variants": [
+        {
+          "id": "A02998-001",
+          "head": "策",
+          "line": 27939
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa02998/001.jpg"
+    },
+    {
+      "marker": "&f470c_.gif;",
+      "candidate": "練",
+      "reading": "練",
+      "basis": "normalized",
+      "gifSha256": "fe48391977783a20f0f6c7289792285c082c0e46832923dcbcfc334238567095",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "半夜敲門心不驚",
+          "field": "q",
+          "ordinal": 1,
+          "excerpt": "兵實紀．卷九．&f470c_.gif;&f1825_.gif;》：「況平時任"
+        }
+      ],
+      "references": [
+        "qi"
+      ],
+      "note": "原圖糸旁，右邊近「東」。內閣文庫藏本卷首的「練兵實紀」與「練將第九」可以對讀。",
+      "variants": [
+        {
+          "id": "A03148-001",
+          "head": "練",
+          "line": 29128
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa03148/001.jpg"
+    },
+    {
+      "marker": "&f50fc_.gif;",
+      "candidate": "葉",
+      "reading": "葉",
+      "basis": "normalized",
+      "gifSha256": "c7065618f0675ee8ddaae8322e387df465f173c423ba9ba1e5cb2853bd9389c6",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "捎",
+          "field": "q",
+          "ordinal": 1,
+          "excerpt": "宋．葛天民〈荷&f50fc_.gif;浦中〉詩：「急雨"
+        }
+      ],
+      "references": [
+        "ge16",
+        "ge17"
+      ],
+      "note": "同一圖號兼收於「葉」和「䈎」。四庫本前葉題「荷葉浦中」，次葉首句「急雨捎荷分外奇」，據題意取「葉」。",
+      "variants": [
+        {
+          "id": "A03525-009",
+          "head": "葉",
+          "line": 33102
+        },
+        {
+          "id": "C09665-001-1",
+          "head": "䈎",
+          "line": 87592
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa03525/009.jpg"
+    },
+    {
+      "marker": "&f65b0_.gif;",
+      "candidate": "關",
+      "reading": "關",
+      "basis": "normalized",
+      "gifSha256": "df2869f83f17c222ac73246432a583b7c3539f9e942054513fce250ff2da8d4b",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "瘜肉",
+          "field": "f",
+          "ordinal": 1,
+          "excerpt": "．唐順之〈山海&f65b0_.gif;陳職方邀登觀海亭"
+        }
+      ],
+      "references": [
+        "tang"
+      ],
+      "note": "書影第七幅題「山海關陳職方邀登觀海亭作」，下一幅有「瘜肉不剪成懸疣」。圖中外框是門，地名為山海關。",
+      "variants": [
+        {
+          "id": "A04398-004",
+          "head": "關",
+          "line": 41462
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa04398/004.jpg"
+    },
+    {
+      "marker": "&f68d1_.gif;",
+      "candidate": "靖",
+      "reading": "靖",
+      "basis": "normalized",
+      "gifSha256": "809413586127d5251f4f2d28bdc40584e2f4e7857ff829a9637e8491a64577a2",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "聚蚊成雷",
+          "field": "q",
+          "ordinal": 1,
+          "excerpt": "十三王傳．中山&f68d1_.gif;王劉勝》：「夫眾"
+        }
+      ],
+      "references": [
+        "han"
+      ],
+      "note": "《漢書》本傳以「中山靖王勝」開頭，文中有「聚蚊成雷」。靖是諡號。",
+      "variants": [
+        {
+          "id": "A04500-001",
+          "head": "靖",
+          "line": 42723
+        }
+      ],
+      "specimen": "https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa04500/001.jpg"
+    }
+  ]
+}
