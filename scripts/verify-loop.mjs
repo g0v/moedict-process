@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 
 const sources = [
   'bend/*.bend', 'bend/cases.json', 'bend/assurance/**/*',
+  'bend/markers/**/*', 'data/gif-markers.json', 'scripts/verify-markers.mjs',
   'bend/lean/*.lean', 'bend/lean/lake*', 'bend/lean/lean-toolchain',
   'src/bend/*', 'scripts/{verify-bend,assurance,lean}.mjs',
 ];

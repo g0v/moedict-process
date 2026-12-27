@@ -1,0 +1,23 @@
+{
+  "format": "b2r-mutations-v1",
+  "mutations": [
+    {
+      "name": "off by one glyph",
+      "find": "17252n",
+      "replace": "17253n",
+      "expect": {"law": "verified"}
+    },
+    {
+      "name": "admit an unreviewed token",
+      "find": "17252n, 0n",
+      "replace": "17252n, Bool.pick(Nat, String.eq(s, \"&3898_.gif;\"), 14488n, 0n)",
+      "expect": {"law": "unreviewed"}
+    },
+    {
+      "name": "emit a glyph outside the reviewed citation",
+      "find": "0n), 0n)",
+      "replace": "0n), 17252n)",
+      "expect": {"law": "outside_citation"}
+    }
+  ]
+}

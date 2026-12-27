@@ -151,6 +151,14 @@ bun run verify
 見[驗證範圍與重現方式](docs/bend-verification.md)。Bun 仍負責工作簿、
 正規表示式、JSON、SQLite 與檔案系統；這些行為靠測試和實際輸出比對確認。
 
+### 引文與釋義中的圖字標記
+
+[`data/gif-markers.json`](data/gif-markers.json) 是獨立清冊，不會改寫辭典或
+pack。19 種標記共 21 處，只有「釃」ㄌㄧˊ 的《集韻》引文核准
+`&4364_.gif;` →「䍤」。`verified` 不代表可以全文取代。其餘 18 種保留原樣。
+`bun run verify:markers <dictionary>` 可唯讀核對含 `pack`、`ptck`、`phck`、
+`pcck` 的目錄。詳見[標記驗證](docs/bend-verification.md#gif-markers)。
+
 ### Golden tests（legacy 對照）
 
 `tests/pack/golden-output.test.ts` 以凍結的 legacy 輸出子集

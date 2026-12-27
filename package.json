@@ -12,6 +12,7 @@
     "pack": "bun run src/bin/pack.ts",
     "verify": "bun scripts/verify-bend.mjs",
     "verify:bend": "bun scripts/verify-bend.mjs --bend-only",
+    "verify:markers": "bun scripts/verify-markers.mjs",
     "verify:watch": "bun scripts/verify-loop.mjs --watch",
     "verify:gen": "bun run bend:compile",
     "verify:check": "bun run verify",

@@ -44,6 +44,7 @@ console.log(`Bend JS matches source; ${cases.length} ABI cases passed`);
 
 if (!process.argv.includes('--bend-only')) {
   run('b2r', ['--version'], '0.5.0');
+  run('bun', ['scripts/verify-markers.mjs']);
   run('bun', ['scripts/assurance.mjs']);
   run('bun', ['scripts/lean.mjs']);
 }

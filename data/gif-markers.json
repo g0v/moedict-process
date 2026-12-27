@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "markers": [
+    {
+      "marker": "&024640008a_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "苔紙",
+          "field": "q"
+        }
+      ]
+    },
+    {
+      "marker": "&20a64_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "施予",
+          "field": "q"
+        }
+      ]
+    },
+    {
+      "marker": "&22471_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "把飯叫饑",
+          "field": "q"
+        },
+        {
+          "lang": "a",
+          "title": "撥蠟法",
+          "field": "f"
+        }
+      ]
+    },
+    {
+      "marker": "&3898_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "咳唾成珠",
+          "field": "f"
+        }
+      ]
+    },
+    {
+      "marker": "&4364_.gif;",
+      "status": "verified",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "釃",
+          "field": "q"
+        }
+      ],
+      "glyph": "䍤",
+      "source": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=73607&la=0"
+    },
+    {
+      "marker": "&f021a_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "施予",
+          "field": "q"
+        }
+      ]
+    },
+    {
+      "marker": "&f04fb_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "宏儒碩學",
+          "field": "q"
+        }
+      ]
+    },
+    {
+      "marker": "&f16ad_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "熏風",
+          "field": "q"
+        }
+      ]
+    },
+    {
+      "marker": "&f1825_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "半夜敲門心不驚",
+          "field": "q"
+        }
+      ]
+    },
+    {
+      "marker": "&f1834_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "衝犯",
+          "field": "f"
+        }
+      ]
+    },
+    {
+      "marker": "&f2bd4_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "安枕",
+          "field": "q"
+        }
+      ]
+    },
+    {
+      "marker": "&f2d9e_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "宏儒碩學",
+          "field": "q"
+        },
+        {
+          "lang": "a",
+          "title": "宏儒碩學",
+          "field": "q"
+        }
+      ]
+    },
+    {
+      "marker": "&f2fe4_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "宏儒碩學",
+          "field": "q"
+        }
+      ]
+    },
+    {
+      "marker": "&f4037_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "彰揚",
+          "field": "q"
+        }
+      ]
+    },
+    {
+      "marker": "&f446a_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "熏風",
+          "field": "q"
+        }
+      ]
+    },
+    {
+      "marker": "&f470c_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "半夜敲門心不驚",
+          "field": "q"
+        }
+      ]
+    },
+    {
+      "marker": "&f50fc_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "捎",
+          "field": "q"
+        }
+      ]
+    },
+    {
+      "marker": "&f65b0_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "瘜肉",
+          "field": "f"
+        }
+      ]
+    },
+    {
+      "marker": "&f68d1_.gif;",
+      "status": "unresolved",
+      "occurrences": [
+        {
+          "lang": "a",
+          "title": "聚蚊成雷",
+          "field": "q"
+        }
+      ]
+    }
+  ]
+}

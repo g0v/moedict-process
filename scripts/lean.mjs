@@ -59,6 +59,15 @@ function extract(theorems) {
   for (const [, text] of keptLaws) visit(text);
   const defs = [...kernel.items].filter(([name]) => keptDefs.has(name));
 
+  const markerKernel = sourceBlocks('markers/kernel.bend', 'def');
+  const markerLaws = sourceBlocks('markers/LAWS.bend', 'law');
+  const imports = ({ header }) => header.replace(/^#.*$/gm, '').trim();
+  if (imports(markerKernel) !== imports(kernel) || imports(markerLaws) !== imports(laws)) {
+    throw new Error('Marker and pack imports differ');
+  }
+  defs.push(...markerKernel.items);
+  keptLaws.push(...markerLaws.items);
+
   rmSync(generated, { recursive: true, force: true });
   mkdirSync(generated, { recursive: true });
   const write = (file, { header }, items) =>
@@ -108,3 +117,18 @@ const olean = `.lake/packages/mathlib/.lake/build/lib/lean/${MATHLIB_MODULE.repl
 if (!existsSync(join(project, olean))) run('lake', ['exe', 'cache', 'get', MATHLIB_MODULE]);
 run('lake', ['build']);
 auditAxioms(theorems);
+
+const { markers } = JSON.parse(readFileSync(join(bend, '../data/gif-markers.json'), 'utf8'));
+const tokens = markers.flatMap(({ marker, occurrences }) => {
+  if (!/^&[0-9a-f]+_\.gif;$/.test(marker)) throw new Error(`Invalid marker ${marker}`);
+  return occurrences.map(() => marker);
+});
+const inventory = `import PackPartition
+def inventory : List String := ${JSON.stringify(tokens)}
+example : inventory.length = 21 := by decide
+example : (inventory.map fun s => markerHit (asText s) true).sum = 1 := by decide
+example : (inventory.map fun s => markerHit (asText s) false).sum = 0 := by decide
+`;
+writeFileSync(join(generated, 'Inventory.lean'), inventory);
+run('lake', ['env', 'lean', 'generated/Inventory.lean']);
+console.log('Lean: 21 occurrences; one candidate, zero hits outside the citation');

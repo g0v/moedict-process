@@ -89,3 +89,36 @@ Taiwanese and Hakka revisions in the fixture README pin the correspondence
 files only, not the dictionary bodies. The dictionary bodies used for
 the `t`, `h`, `c` golden tests were respectively `4626bfc`, `c1a2857`,
 and `f7bd225` (Cross-Strait structural comparison).
+
+## GIF markers
+
+`data/gif-markers.json` is a review inventory, not a substitution table.
+Its UTF-8 bytes use two-space JSON indentation and a final LF. Markers are
+sorted as ASCII strings. Occurrences are sorted by title, with duplicates
+preserved. Each `q` is a quotation and each `f` is definition text. Of 21
+occurrences, four are `f` (衝犯、瘜肉、撥蠟法、咳唾成珠); the other 17 are
+`q`. Both mentions of `&f2d9e_.gif;` in one 宏儒碩學 quotation count.
+
+Only the Mandarin headword 釃, reading ㄌㄧˊ, field `q`, in the exact text
+`《集韻．平聲．支韻》：「釃，以水&4364_.gif;糟。」` after removing link marks
+has an approved reading of the marker: 䍤 (U+4364). The
+[Ministry of Education entry B05267](https://dict.variants.moe.edu.tw/dictView.jsp?ID=73607&la=0)
+returned HTTP 404 on 2026-12-27, but its HTML `Description` metadata
+contained reading ㈡ and the quotation with 䍤. No other spelling has
+been inferred from a filename.
+
+```sh
+bun run verify:markers                  # snapshot, BendTT, JS and AnTT
+bun run verify:markers "$dictionary"    # also scan the four pack directories
+BEND_RECEIPTS_DIR="$out" bun run verify # also check the Mathlib client
+```
+
+The optional scan checks the full multiset and supplies the context flag
+from the actual reading and quotation. The JSON alone does not encode
+either. `bend/markers/kernel.bend` returns zero outside that context or
+for any other token. `assurance-markers.json` records four core-confirmed
+laws and named refutations for the wrong glyph, a second token and a
+context bypass. `markers_by_bucket` applies `pack_buckets_sum` to
+occurrence IDs, not distinct tokens. Lean also checks the expanded JSON
+list has length 21, one candidate and no hits with the flag off. These
+checks never write to the dictionary or a pack.
