@@ -147,6 +147,15 @@ describe('collectXlsxFiles', () => {
 });
 
 describe('codepointCompare', () => {
+  it('preserves the exact scalar difference or remaining UTF-16 length', () => {
+    for (const prefix of ['', '𠀀', '字'.repeat(100_000)]) {
+      expect(codepointCompare(prefix + 'a', prefix + 'z')).toBe(-25);
+      expect(codepointCompare(prefix + '𠀈', prefix + '𠀀')).toBe(8);
+      expect(codepointCompare(prefix + '\ud800', prefix + '\ud800\udc00')).toBe(0xd800 - 0x10000);
+      expect(codepointCompare(prefix + '𠀀b', prefix)).toBe(3);
+    }
+  });
+
   it('returns 0 for byte-equal strings', () => {
     // Kills `+=` → `-=` mutants on stride: under those, ai/bi go negative
     // and codePointAt(-1) returns undefined, leading to NaN comparisons.

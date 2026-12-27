@@ -34,7 +34,7 @@ reports/
 .stryker-tmp/
 tsconfig.tsbuildinfo
 bun.lock.backup
-# LemmaScript/Dafny/Lean generated proof artifacts
+# Keep local artifacts from pre-Bend checkouts out of commits.
 *.dfy.gen
 *.dfy
 *.types.lean

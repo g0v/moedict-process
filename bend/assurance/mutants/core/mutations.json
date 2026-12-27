@@ -1,0 +1,17 @@
+{
+  "format": "b2r-mutations-v1",
+  "mutations": [
+    {
+      "name": "swap the Mandarin and other bucket masks",
+      "find": "mask = Bool.pick(Nat, mandarin, 1024n, 128n)",
+      "replace": "mask = Bool.pick(Nat, mandarin, 128n, 1024n)",
+      "expect": {"law": "bucket_index_in_range"}
+    },
+    {
+      "name": "stop skipping titles that start with U+2FFA",
+      "find": "orb(Nat.is_eq(c, 12280n), Nat.is_eq(c, 12282n))",
+      "replace": "Nat.is_eq(c, 12280n)",
+      "expect": {"law": "skip_ids_2ffa"}
+    }
+  ]
+}

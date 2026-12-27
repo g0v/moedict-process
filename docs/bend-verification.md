@@ -1,0 +1,91 @@
+# What `bun run verify` checks
+
+`bend/kernel.bend` is the implementation. `bun run bend:compile` emits
+`src/bend/kernel.mjs`. The TypeScript adapters pass UTF-16 code units, not
+UTF-8 bytes or a list of already decoded codepoints. A lone surrogate is
+therefore observable. The verifier compiles to a temporary file and compares
+bytes; it never repairs the checked-in module during a check.
+
+## Contracts
+
+The ten files in the previous verification manifest map to the following
+properties. `bend/PROOF.bend` discharges the 43 laws in `bend/LAWS.bend`
+and the three refinements in `bend/Contracts.bend`. Run
+`bend bend/PROOF.bend --verdict` to check them together. A law file on its
+own contains declarations, not their proofs.
+
+| Consumer under `src/` | Property checked in Bend |
+| --- | --- |
+| `excel.ts` | Empty and stub cells map to 0, other cells to 1. Legacy columns are 10/11. From 18 columns on, select 15 and no notes; never 16, including over a list of rows. The adapter maps the missing-column tag to −1. |
+| `process.ts` | Comparison agrees with lexicographic order on decoded lists. Zero iff UTF-16 inputs are identical, even for unpaired units. Transitivity, sign reversal and signed-difference antisymmetry. |
+| `pack/codepoint.ts` | Count is at most the unit length and positive on nonempty input. The bucket unit is in 0…65535 for 16-bit inputs. |
+| `pack/bucket.ts` | Modulus bounds for codes, titles and lists of titles. Removing linking marks leaves neither mark and cannot increase length. |
+| `pack/prefix.ts` | For every sequence of nonempty insertions the actual prefix slices have one or two units. Empty titles contribute no key. |
+| `pack/autolink.ts` | PUA range predicate; every collected value is private-use and no two results are equal. |
+| `pack/special.ts` | A CSV row has between one and `line.length + 1` fields. The parser accumulates fields backwards and consumes one unit per step. |
+| `pack/pipeline.ts` | Empty input yields zero chunks. Otherwise the count is positive and no greater than the positive integer part count. Bun materializes the slices. |
+| `pack/variants.ts` | Unicode scalar range and exclusion of surrogates; invalid, private-use and resolved are exhaustive and disjoint. PUA ranges imply scalar validity. |
+| `pack/xref.ts` | Reverse lookup preserves both the heteronym ID and the Mandarin word. |
+
+Additional laws cover title rejection for three IDS prefixes and a four-digit
+lowercase hex token. Tests also exercise tokens inside a title and variation
+selectors. The collection results describe rows passed to a kernel, not
+the effects of a worker, a writer, or an upstream filter.
+
+## Independent checks
+
+`scripts/assurance.mjs` copies whole declarations from the production files,
+following dependencies. It checks the receipt for each law, rejects holes
+and added axioms, and requires a named refutation for each mutation.
+
+* `assurance-core.json`: `b2r verify --proof antt --require-core` proves 28
+  laws. Swapping the bucket limits or accepting U+2FFA must be refuted.
+* `assurance-reader.json`: 33 laws **including** those 28. The upper Unicode
+  literals exceed the core reader's limit. This tier allows reader-confirmed
+  translations; AnTT still checks the proofs. Reading column 16 or treating
+  an 18-column row as legacy must be refuted.
+
+The eight comparison laws and two PUA collection laws depend on the
+surrogate decoder, which b2r 0.5.0 cannot read back here. They and the three
+host refinements are checked by BendTT, not claimed as AnTT proofs.
+`bend/assurance/proofs/Lists.antt` supplies the list inductions for count,
+CSV and reverse lookups. AnTT uses native natural-number operations. Its
+upstream assurance target is x86-64 Linux; CI uses that platform.
+
+`scripts/lean.mjs` cuts the bucket definitions and `bucket_in_range` from
+the same sources. `b2r lean` produces `B2R.lean`. The Mathlib client
+`bend/lean/PackPartition.lean` proves range membership, conservation of
+arbitrary additive row weights, and permutation after concatenating the
+buckets, including repeated rows. The audit allows only `propext`,
+`Classical.choice` and `Quot.sound`. The client uses ordinary imports
+because b2r 0.5.0 emits a non-`module` Lean file.
+
+## Runtime evidence
+
+The compiler, TypeScript conversions, long-string block boundaries, exact
+numeric distance at the JS boundary, workbook reader, JSON, regex, worker
+transport and filesystem are not verified as machine code. The JS checks
+use `bend/cases.json`; `bun test` exercises the adapters and pack contracts.
+
+For the migration, run the following once at `735443d` and once at the new
+revision with separate empty output paths and the same inputs:
+
+```sh
+MOEDICT_SOURCE_DIR="$sheets" MOEDICT_OUTPUT="$out.json" bun run parse
+MOEDICT_PACK_INPUT="$input" MOEDICT_PACK_OUTPUT="$out" PACK_CONCURRENCY=8 bun run pack a
+```
+
+Compare JSON with `cmp` and output trees with `diff -qr`. The workbook run
+produced 161,189 entries from 163,916 rows with identical JSON. With
+`dict-revised-translated.json` and `dict-concised.audio.json`, all 162,181
+relative paths and file contents matched, including all 1,024 buckets.
+The pinned correspondence inputs also produced identical `xref.json`
+files and `t/xref-by-id.json`.
+
+For the Mandarin golden test, use the prior revision's tree as
+`LEGACY_FIXTURE_ROOT` with the same source directory. The July fixture
+predates the 53-title NFD fix and later changes to audio ownership. The
+Taiwanese and Hakka revisions in the fixture README pin the correspondence
+files only, not the dictionary bodies. The dictionary bodies used for
+the `t`, `h`, `c` golden tests were respectively `4626bfc`, `c1a2857`,
+and `f7bd225` (Cross-Strait structural comparison).

@@ -1,31 +1,21 @@
 import { readFileSync } from 'node:fs';
 import * as XLSX from 'xlsx';
+import {
+  cellTypeToCtype as bendCellTypeToCtype,
+  definitionSourceColumn,
+} from './bend/host';
 import type { SourceCell } from './types';
 
 export type CellType = 'b' | 'e' | 'n' | 's' | 'd' | 'z';
 
 /** Map an XLSX cell type to empty (0) / non-empty (1) classification. */
 export function cellTypeToCtype(cellType: CellType | undefined): number {
-  //@ verify
-  //@ ensures \result === 0 || \result === 1
-  //@ ensures (cellType === undefined || cellType === 'z') ==> \result === 0
-  //@ ensures (cellType !== undefined && cellType !== 'z') ==> \result === 1
-  return cellType === undefined || cellType === 'z' ? 0 : 1;
+  const kind = cellType === undefined ? 0 : cellType === 'z' ? 1 : 2;
+  return bendCellTypeToCtype(kind);
 }
 
 /** Select a definition-bearing source column: 0=primary, 1=legacy editorial notes. */
-export function definitionSourceColumn(rowLength: number, source: number): number {
-  //@ verify
-  //@ requires rowLength >= 0
-  //@ requires source === 0 || source === 1
-  //@ ensures (rowLength >= 18 && source === 0) ==> \result === 15
-  //@ ensures (rowLength >= 18 && source === 1) ==> \result === -1
-  //@ ensures (rowLength < 18 && source === 0) ==> \result === 10
-  //@ ensures (rowLength < 18 && source === 1) ==> \result === 11
-  //@ ensures rowLength >= 18 ==> \result !== 16
-  if (source === 0) return rowLength >= 18 ? 15 : 10;
-  return rowLength >= 18 ? -1 : 11;
-}
+export { definitionSourceColumn };
 
 /** Iterate rows of the first sheet of an xlsx file, skipping the header row. */
 export function* iterateSheetRows(filePath: string): Generator<SourceCell[]> {

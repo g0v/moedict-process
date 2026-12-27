@@ -128,7 +128,7 @@ Each bucket file is a single-line JSON object keyed by escaped title:
 
 ## Trust boundaries
 
-The following are explicitly **not** verified by LemmaScript and are covered by
+The following are outside the [Bend kernel proofs](bend-verification.md) and are covered by
 property tests and golden-output regression tests:
 
 - JavaScript `RegExp` behavior in LTM replacement and regex generation.

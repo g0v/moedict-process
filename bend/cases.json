@@ -1,0 +1,21 @@
+[
+  {"fn": "definition_source_column", "args": [18, 0], "expected": 15},
+  {"fn": "definition_source_column", "args": [18, 1], "expected": 0},
+  {"fn": "definition_source_column", "args": [14, 0], "expected": 10},
+  {"fn": "definition_source_column", "args": [14, 1], "expected": 11},
+  {"fn": "bucket_index", "args": [20013, true], "expected": 557},
+  {"fn": "bucket_index", "args": [20013, false], "expected": 45},
+  {"fn": "classify_hex", "args": [57344], "expected": 1},
+  {"fn": "classify_hex", "args": [20013], "expected": 2},
+  {"fn": "classify_hex", "args": [55296], "expected": 0},
+  {"fn": "cell_ctype", "args": [0], "expected": 0},
+  {"fn": "cell_ctype", "args": [1], "expected": 0},
+  {"fn": "cell_ctype", "args": [2], "expected": 1},
+  {"fn": "modern_never_selects_16", "args": [18], "expected": true},
+  {"fn": "modern_never_selects_16", "args": [14], "expected": true},
+  {"fn": "split_chunk_size", "args": [10, 3], "expected": 4},
+  {"fn": "is_pua", "args": [57344], "expected": true},
+  {"fn": "is_unicode_scalar", "args": [55296], "expected": false},
+  {"fn": "unit_u16", "args": [20013], "expected": true},
+  {"fn": "unit_u16", "args": [70000], "expected": false}
+]

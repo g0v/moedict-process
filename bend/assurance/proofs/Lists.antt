@@ -1,0 +1,70 @@
+-- The list inductions that b2r's automatic search does not find.
+-- clients.json binds the four law-* theorems to the laws in bend/LAWS.bend.
+use specs as specs
+from Prim.Native.Nat use ℕ, ◌+◌, ◌≤◌
+from RattleGenerated.Prelude use Bool, true, false, cond, eqb, leb, ◌≡◌
+
+-- Skipping a unit never counts more than the units that remain.
+pub count_le_len :
+    (units : specs.ListNat) (skip : Bool) → specs.count_units units skip ≤ specs.list_len units
+count_le_len specs.NilNat skip = grind
+count_le_len (specs.ConNat h t) true = grind (count_le_len t false)
+count_le_len (specs.ConNat h t) false = grind (count_le_len t (specs.is_high h))
+
+pub law-codepoint_count_le_len :
+    (units : specs.ListNat) → leb (specs.codepoint_count units) (specs.list_len units) ≡ true
+unfolding specs.codepoint_count
+law-codepoint_count_le_len units = grind (count_le_len units false)
+
+pub list_eq_refl : (units : specs.ListNat) → specs.list_eq units units ≡ true
+unfolding specs.list_eq specs.andb
+list_eq_refl specs.NilNat = grind
+list_eq_refl (specs.ConNat h t) = grind (list_eq_refl t)
+
+pub law-reverse_xref_id_id :
+    (units : specs.ListNat) → specs.list_eq (specs.reverse_xref_id units) units ≡ true
+unfolding specs.reverse_xref_id
+law-reverse_xref_id_id units = list_eq_refl units
+
+pub law-reverse_xref_word_id :
+    (units : specs.ListNat) → specs.list_eq (specs.reverse_xref_word units) units ≡ true
+unfolding specs.reverse_xref_word
+law-reverse_xref_word_id units = list_eq_refl units
+
+pub reverse_fields_count :
+    (xs acc : specs.ListListNat)
+    → specs.field_count (specs.reverse_fields xs acc) ≡ specs.field_count xs + specs.field_count acc
+unfolding specs.reverse_fields
+reverse_fields_count specs.NilListNat acc = grind
+reverse_fields_count (specs.ConListNat x xs) acc =
+    grind (reverse_fields_count xs (specs.ConListNat (specs.reverse_units x specs.NilNat) acc))
+
+-- A separator adds one field; any other unit adds none.
+pub csv_push_count :
+    (sep : Bool) (cur : specs.ListNat) (fields : specs.ListListNat)
+    → (specs.field_count fields ≤ specs.field_count (specs.csv_push sep cur fields))
+      × (specs.field_count (specs.csv_push sep cur fields) ≤ specs.field_count fields + 1)
+unfolding specs.csv_push
+csv_push_count true cur fields = (grind, grind)
+csv_push_count false cur fields = (grind, grind)
+
+-- Each unit read adds at most one field to those already finished.
+pub parse_csv_go_count :
+    (units : specs.ListNat) (quoted closed : Bool) (cur : specs.ListNat) (fields : specs.ListListNat)
+    → (specs.field_count fields + 1 ≤ specs.field_count (specs.parse_csv_go units quoted closed cur fields))
+      × (specs.field_count (specs.parse_csv_go units quoted closed cur fields)
+          ≤ specs.field_count fields + 1 + specs.list_len units)
+unfolding specs.parse_csv_go
+parse_csv_go_count specs.NilNat quoted closed cur fields =
+    let count = reverse_fields_count (specs.ConListNat cur fields) specs.NilListNat in
+    (grind (count), grind (count))
+parse_csv_go_count (specs.ConNat h t) quoted closed cur fields =
+    let pushed = csv_push_count (specs.csv_separator h quoted) cur fields in
+    let quote = eqb h 34 in
+    let rest = parse_csv_go_count t (cond quote (specs.notb quoted) quoted) (specs.andb quoted quote)
+        (specs.csv_current h quoted closed cur) (specs.csv_push (specs.csv_separator h quoted) cur fields) in
+    (grind (pushed, rest), grind (pushed, rest))
+
+pub law-csv_field_bounds : (units : specs.ListNat) → specs.csv_bounds_ok units ≡ true
+unfolding specs.csv_bounds_ok specs.andb
+law-csv_field_bounds units = grind (parse_csv_go_count units false false specs.NilNat specs.NilListNat)

@@ -2,7 +2,13 @@ import { describe, expect, it, beforeEach, afterEach } from 'bun:test';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 import { tmpdir } from 'node:os';
-import { buildSpecialPacks, buildCategoryFiles } from '~/pack/special';
+import {
+  appendTwblgEmptyReadings,
+  buildCategoryFiles,
+  buildSpecialPacks,
+  buildTwblgIndex,
+} from '~/pack/special';
+import type { GrokEntry } from '~/pack/types';
 
 // Legacy fixture a/ specials still embed plane-15 PUA; happy-path tests use
 // synthetic PUA-free inputs. Rejection is covered by tests/pack/pua-gate.test.ts.
@@ -59,6 +65,49 @@ describe('buildSpecialPacks', () => {
     expect(body.startsWith('{"%3D%u5730%u540D":')).toBe(true);
     expect(body).toContain('"%3D%u5730%u540D":');
     expect(body).not.toContain('"成語"');
+  });
+});
+
+describe('Taiwanese source CSV', () => {
+  let root: string;
+  let csv: string;
+  beforeEach(() => {
+    root = fs.mkdtempSync(path.join(tmpdir(), 'twblg-csv-'));
+    csv = path.join(root, '詞目總檔.csv');
+  });
+  afterEach(() => {
+    fs.rmSync(root, { recursive: true, force: true });
+  });
+
+  it('indexes titles with quoted commas, doubled quotes, and astral characters', async () => {
+    fs.writeFileSync(
+      csv,
+      [
+        '主編碼,屬性,詞目,音讀,文白屬性,部首',
+        '1,1,"一時,一時",tsi̍t-sî,,一',
+        '2,"25","講""話""",kóng-uē,,言',
+        '3,5, 𪜶 ,in,,人',
+        '4,3,略過,,,',
+        '5,1',
+        '6,2,"未完,A',
+        '',
+      ].join('\r\n'),
+    );
+    const output = path.join(root, 't', 'index.json');
+    await buildTwblgIndex(csv, output);
+    expect(JSON.parse(fs.readFileSync(output, 'utf8'))).toEqual(
+      ['一時,一時', '講"話"', '𪜶', '未完,A'].sort(),
+    );
+  });
+
+  it('keeps column positions when a quoted field precedes the reading label', () => {
+    fs.writeFileSync(csv, '1,2,蛇,"siâ, tsuâ",1,虫\n2,2,蛇,sô,,\n');
+    const entries: GrokEntry[] = [{ t: '蛇', h: [] }];
+    appendTwblgEmptyReadings(entries, csv);
+    expect(entries[0]!.h).toEqual([
+      { T: 'siâ, tsuâ'.normalize('NFD'), d: [], reading: '文' },
+      { T: 'sô'.normalize('NFD'), d: [] },
+    ]);
   });
 });
 

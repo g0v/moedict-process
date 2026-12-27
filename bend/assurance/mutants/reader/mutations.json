@@ -1,0 +1,17 @@
+{
+  "format": "b2r-mutations-v1",
+  "mutations": [
+    {
+      "name": "read modern definitions from the unused column 16",
+      "find": "Bool.pick(Nat, modern, 15n, 10n)",
+      "replace": "Bool.pick(Nat, modern, 16n, 10n)",
+      "expect": {"law": "modern_never_selects_16"}
+    },
+    {
+      "name": "treat 18-column rows as legacy",
+      "find": "pick_source_column(Nat.is_le(18n, row_len)",
+      "replace": "pick_source_column(Nat.is_le(19n, row_len)",
+      "expect": {"law": "modern_primary_column"}
+    }
+  ]
+}

@@ -5,7 +5,7 @@ moedict-process
 [moedict.tw](https://www.moedict.tw/)、離線 App 與凍結版
 [moedict.org](https://www.moedict.org/) 所需的全部字典資料 —— 解析、翻譯整併、
 打包（pack）、索引與跨語言對照，一律在本 repo 完成。
-Bun / TypeScript implementation, with LemmaScript-verified core models.
+解析與打包共用 Bend 核心，編譯成 JavaScript 後由 Bun 呼叫。
 
 自 2026-07-10 起，本 repo 取代 `moedict-webkit` 的 LiveScript / Perl / Python 2
 pack 工具鏈，成為唯一的資料重建路徑（見〈Downstream consumers〉）。
@@ -23,14 +23,15 @@ flowchart LR
 Requirements
 ------------
 
-* [Bun](https://bun.com/) ≥ 1.3
+* [Bun](https://bun.com/) ≥ 1.4.4
 * Optional: `xz` on `PATH`（產 `dict-revised.json.xz` 用，缺少則跳過）
 * Optional: Python 3.9+ 與 `lxml`（只有 `scripts/translation/` 需要）：
   `pip install -r scripts/translation/requirements.txt`
-* Optional: [Dafny](https://dafny.org/) 4.9 + `lemmascript`（跑 `bun run verify` 用）
+* 只有重編或驗證核心才需要 [Bend](https://bend-lang.com/) 2.0.41。
+  完整驗證另需 Git、Clang、Rust 與兩版 Lean，見下方說明。
 
 ```sh
-bun install
+bun install --frozen-lockfile
 ```
 
 Pipeline stages
@@ -122,17 +123,33 @@ Verification & tests
 --------------------
 
 ```sh
-bun test                 # 216 tests: unit + property + integration
+bun test                 # unit + property + integration
 bun run typecheck        # tsc strict
 bun run lint             # eslint
 bun run test:coverage    # coverage report
 bun run stryker          # mutation testing
-bun run verify           # LemmaScript → Dafny：驗證 src/pack 核心模型
+bun run bend:compile     # 修改 bend/kernel.bend 後重編，連同產物提交
+bun run verify:bend      # BendTT、比對編譯產物、執行 ABI 案例
+bun run verify           # 上述檢查 + AnTT、變異反例、Lean / Mathlib
+bun run verify:watch     # 證明來源變更時重跑完整驗證
 ```
 
-`src/pack/{codepoint,bucket,prefix,serializer,…}.ts` 帶 LemmaScript `//@` 規格，
-由 Dafny 後端驗證（`LemmaScript-files.txt` 列出驗證範圍）。JS `RegExp`、
-`JSON.stringify`、檔案系統與 audio-map 啟發式屬明示的信任邊界，由測試涵蓋。
+首次完整驗證，先安裝 Bend 2.0.41、[elan](https://github.com/leanprover/elan)
+與 [rustup](https://rustup.rs/)，再執行：
+
+```sh
+elan toolchain install leanprover/lean4:v4.34.0   # BendTT 首次建置
+elan toolchain install leanprover/lean4:v4.37.1   # b2r 與 Mathlib
+bun run b2r setup --antt
+bun run verify
+```
+
+`bun.lock` 固定 `bend2rattle` 0.5.0。第一次執行會在 `bend/lean/.lake`
+下載並建置 Mathlib 所需模組。`BEND_RECEIPTS_DIR=<dir> bun run verify`
+另存兩張 AnTT 驗證收據。完整驗證缺少工具或產物過期會失敗，不會跳過。
+
+見[驗證範圍與重現方式](docs/bend-verification.md)。Bun 仍負責工作簿、
+正規表示式、JSON、SQLite 與檔案系統；這些行為靠測試和實際輸出比對確認。
 
 ### Golden tests（legacy 對照）
 

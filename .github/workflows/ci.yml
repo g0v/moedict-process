@@ -4,37 +4,65 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: oven-sh/setup-bun@v2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          bun-version: latest
-
-      - name: setup dafny
-        uses: dafny-lang/setup-dafny-action@v1
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
         with:
-          dafny-version: '4.9.0'
-
-      - name: setup node
-        uses: actions/setup-node@v4
+          bun-version: '1.4.4'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
-      - name: install lemmascript
-        run: npm install -g lemmascript
-
-      - name: setup python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
       - name: install translation script deps
         run: pip install -r scripts/translation/requirements.txt
 
-      - run: bun install
+      - run: bun install --frozen-lockfile
       - run: bun run build
       - run: bun run lint
       - run: bun test
+
+      - name: Install Bend and Lean (4.34.0 for BendTT, 4.37.1 for b2r)
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          archive=bend-2.0.41-linux-x64.tar.gz
+          curl -fsSL --retry 3 -o "$archive" \
+            "https://github.com/bendlang/bend/releases/download/v2.0.41/$archive"
+          echo "dd76436bd4f9fca944ca3a9afe5c4bfeb1d0049ec82186f174da470ffb73e25b  $archive" | sha256sum -c -
+          mkdir -p "$HOME/.bend"
+          tar -xzf "$archive" --strip-components=1 -C "$HOME/.bend"
+          echo "$HOME/.bend/bin" >> "$GITHUB_PATH"
+          install_lean() {
+            local archive="lean-$1-linux.tar.zst"
+            curl -fsSL --retry 3 -o "$archive" \
+              "https://github.com/leanprover/lean4/releases/download/v$1/$archive"
+            echo "$2  $archive" | sha256sum -c -
+            mkdir -p "$3"
+            tar --zstd -xf "$archive" --strip-components=1 -C "$3"
+            rm "$archive"
+          }
+          install_lean 4.34.0 caaa98356098c85dc0fcbbd28e1ec66f39eb6551829972b752ff20e1286b646b \
+            "$HOME/.elan/toolchains/leanprover--lean4---v4.34.0"
+          install_lean 4.37.1 dd354d8f12414de3ca9c53290c70c38f4272bd6d6c9b659da24fd3438873bea1 \
+            "$RUNNER_TEMP/lean"
+          echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.cache/bend2rattle/antt
+            bend/lean/.lake
+          key: proof-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('node_modules/bend2rattle/antt.lock.json', 'bend/lean/lake-manifest.json', 'bend/lean/lean-toolchain') }}
+      - run: bun run b2r setup --antt
       - run: bun run verify

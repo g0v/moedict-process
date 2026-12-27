@@ -1,5 +1,9 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
+import {
+  classifyHexCodePoint as bendClassifyHexCodePoint,
+  isUnicodeScalar,
+} from '../bend/host';
 import { isPuaCodePoint } from './autolink';
 import { canonicalJson, cLocaleCompare } from './serializer';
 
@@ -14,20 +18,7 @@ export interface VariantsOutput { resolvedGlyphs: Record<string, string[]>; head
 const HEX_IMAGE = /^\/variants\/tmp\/([0-9a-f]+)\.png$/i;
 const EDUCODE = /^[ABCN]\d{5}(?:-\d{3}(?:-\d+)*)?$/;
 
-/**
- * True exactly for Unicode scalar values: non-negative integers up to
- * U+10FFFF, excluding the surrogate range. `String.fromCodePoint` accepts
- * precisely these inputs without throwing, and `codepoint()` formats them.
- * Total over all JS numbers: non-integers, NaN, and infinities return false
- * (the floor conjunct is trivially true under the verified precondition, so
- * the proof covers the integer domain and the runtime rejects the rest).
- */
-export function isUnicodeScalar(cp: number): boolean {
-  //@ verify
-  //@ requires cp === Math.floor(cp)
-  //@ ensures \result === (cp >= 0 && cp <= 0x10FFFF && !(cp >= 0xD800 && cp <= 0xDFFF))
-  return cp === Math.floor(cp) && cp >= 0 && cp <= 0x10ffff && !(cp >= 0xd800 && cp <= 0xdfff);
-}
+export { isUnicodeScalar };
 
 /**
  * Partition a candidate codepoint (decoded from a kcwu PNG filename or an
@@ -35,18 +26,12 @@ export function isUnicodeScalar(cp: number): boolean {
  * - 'resolved': a real assigned-range scalar safe to emit as text;
  * - 'private-use': a PUA scalar (BMP or planes 15/16) that must stay symbolic;
  * - 'invalid': not a Unicode scalar at all (out of range or surrogate).
- * The three ensures are biconditionals over disjoint, exhaustive conditions,
- * so exactly one category holds for every input.
  */
 export function classifyHexCodePoint(cp: number): 'resolved' | 'private-use' | 'invalid' {
-  //@ verify
-  //@ requires cp === Math.floor(cp) && cp >= 0
-  //@ ensures (\result === 'invalid') === (cp > 0x10FFFF || (cp >= 0xD800 && cp <= 0xDFFF))
-  //@ ensures (\result === 'private-use') === ((cp >= 0xE000 && cp <= 0xF8FF) || (cp >= 0xF0000 && cp <= 0xFFFFD) || (cp >= 0x100000 && cp <= 0x10FFFD))
-  //@ ensures (\result === 'resolved') === (cp <= 0x10FFFF && !(cp >= 0xD800 && cp <= 0xDFFF) && !((cp >= 0xE000 && cp <= 0xF8FF) || (cp >= 0xF0000 && cp <= 0xFFFFD) || (cp >= 0x100000 && cp <= 0x10FFFD)))
-  if (!isUnicodeScalar(cp)) return 'invalid';
-  if (isPuaCodePoint(cp)) return 'private-use';
-  return 'resolved';
+  const kind = bendClassifyHexCodePoint(cp);
+  if (kind === 1) return 'private-use';
+  if (kind === 2) return 'resolved';
+  return 'invalid';
 }
 
 export function codepoint(cp: number): string {

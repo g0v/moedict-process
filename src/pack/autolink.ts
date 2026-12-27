@@ -1,6 +1,10 @@
 import * as fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
+import {
+  findPuaCodePoints,
+  isPuaCodePoint,
+} from '../bend/host';
 import { codepointCount } from './codepoint';
 import { canonicalJson } from './serializer';
 import type { GrokEntry } from './types';
@@ -141,49 +145,7 @@ export function expandPuaTokens(input: string): string {
   });
 }
 
-/** True for BMP and supplementary Private Use Areas. */
-export function isPuaCodePoint(cp: number): boolean {
-  //@ verify
-  //@ ensures \result === ((cp >= 0xE000 && cp <= 0xF8FF) || (cp >= 0xF0000 && cp <= 0xFFFFD) || (cp >= 0x100000 && cp <= 0x10FFFD))
-  return (
-    (cp >= 0xe000 && cp <= 0xf8ff) ||
-    (cp >= 0xf0000 && cp <= 0xffffd) ||
-    (cp >= 0x100000 && cp <= 0x10fffd)
-  );
-}
-
-/** Collect distinct PUA codepoints in `text` (order of first appearance). */
-export function findPuaCodePoints(text: string): number[] {
-  //@ verify
-  //@ requires text.length >= 0
-  //@ ensures forall(k, (0 <= k && k < \result.length) ==> ((\result[k] >= 0xE000 && \result[k] <= 0xF8FF) || (\result[k] >= 0xF0000 && \result[k] <= 0xFFFFD) || (\result[k] >= 0x100000 && \result[k] <= 0x10FFFD)))
-  //@ ensures forall(i, forall(j, (0 <= i && i < j && j < \result.length) ==> \result[i] !== \result[j]))
-  let seen: Set<number> = new Set<number>();
-  let out: number[] = [];
-  let i = 0;
-  while (i < text.length) {
-    //@ invariant 0 <= i && i <= text.length
-    //@ invariant forall(k, (0 <= k && k < out.length) ==> ((out[k] >= 0xE000 && out[k] <= 0xF8FF) || (out[k] >= 0xF0000 && out[k] <= 0xFFFFD) || (out[k] >= 0x100000 && out[k] <= 0x10FFFD)))
-    //@ invariant forall(a, forall(b, (0 <= a && a < b && b < out.length) ==> out[a] !== out[b]))
-    //@ invariant forall(k, (0 <= k && k < out.length) ==> seen.has(out[k]))
-    const c = text.charCodeAt(i);
-    let cp = c;
-    let stride = 1;
-    if (0xD800 <= c && c <= 0xDBFF && i + 1 < text.length) {
-      const low = text.charCodeAt(i + 1);
-      if (0xDC00 <= low && low <= 0xDFFF) {
-        cp = 0x10000 + (c - 0xD800) * 0x400 + (low - 0xDC00);
-        stride = 2;
-      }
-    }
-    if (isPuaCodePoint(cp) && !seen.has(cp)) {
-      seen = seen.add(cp);
-      out = [...out, cp];
-    }
-    i += stride;
-  }
-  return out;
-}
+export { findPuaCodePoints, isPuaCodePoint };
 
 /**
  * The 131 MOE plane-15 PUA variant-glyph codepoints — the full cmap of MOE's

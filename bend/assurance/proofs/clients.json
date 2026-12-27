@@ -1,0 +1,25 @@
+{
+  "format": "b2r-clients-v1",
+  "modules": [
+    {
+      "file": "Lists.antt",
+      "theorems": [
+        "count_le_len",
+        "law-codepoint_count_le_len",
+        "list_eq_refl",
+        "law-reverse_xref_id_id",
+        "law-reverse_xref_word_id",
+        "reverse_fields_count",
+        "csv_push_count",
+        "parse_csv_go_count",
+        "law-csv_field_bounds"
+      ]
+    }
+  ],
+  "bindings": [
+    {"file": "Lists.antt", "theorem": "law-codepoint_count_le_len", "law": "codepoint_count_le_len"},
+    {"file": "Lists.antt", "theorem": "law-reverse_xref_id_id", "law": "reverse_xref_id_id"},
+    {"file": "Lists.antt", "theorem": "law-reverse_xref_word_id", "law": "reverse_xref_word_id"},
+    {"file": "Lists.antt", "theorem": "law-csv_field_bounds", "law": "csv_field_bounds"}
+  ]
+}

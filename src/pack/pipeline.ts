@@ -1,5 +1,3 @@
-//@ safe-slice
-
 import * as fs from 'node:fs';
 import * as os from 'node:os';
 import * as path from 'node:path';
@@ -16,7 +14,8 @@ import {
 } from './autolink';
 import type { AutolinkJob, AutolinkResult, AutolinkCandidate } from './autolink-worker';
 import { PackWriter } from './io';
-import { bucketIndex, isSkippedTitle } from './bucket';
+import { chunkLayout } from '../bend/host';
+import { bucketIndex, filenameForTitle, isSkippedTitle } from './bucket';
 import { cLocaleCompare, canonicalJson } from './serializer';
 import {
   appendTwblgEmptyReadings,
@@ -144,7 +143,7 @@ async function packLang(
     const bucket = Number(bucketStr);
     const expandedPayload = expandPuaTokens(payload);
     const titleMatch = expandedPayload.match(/"t":"([^"]+)"/);
-    const fileTitle = (titleMatch?.[1] ?? '').replace(/[`~]/g, '');
+    const fileTitle = filenameForTitle(titleMatch?.[1] ?? '');
     assertNoPua(
       expandedPayload,
       `lang=${lang} title=${fileTitle || bucketTitle}`,
@@ -203,42 +202,11 @@ async function autolinkParallel(
   return lines;
 }
 
-function splitChunks<T>(items: T[], parts: number): T[][] {
-  //@ verify
-  //@ type T (==)
-  //@ requires items.length >= 0
-  //@ requires parts >= 1
-  //@ requires parts === Math.floor(parts)
-  //@ contract Contiguous non-overlapping slices covering `items` in order:
-  //@        with size = ceil(|items|/parts), chunk k is
-  //@        items[k*size .. min((k+1)*size, |items|)]. Flattening recovers items.
-  //@ ensures (items.length === 0 ==> \result.length === 0)
-  //@ ensures (items.length > 0 ==> (\result.length >= 1 && \result.length <= parts))
-  if (items.length === 0) {
-    return [];
-  }
-  // Integer ceil-div: ceil(L/n) == floor((L+n-1)/n) for n >= 1, L >= 0.
-  // Semantically identical to Math.ceil(items.length / parts) under parts >= 1.
-  const size = Math.floor((items.length + parts - 1) / parts);
-  const chunks: T[][] = [];
-  let k = 0;
-  let start = 0;
-  while (start < items.length) {
-    //@ invariant 0 <= start && start <= items.length
-    //@ invariant 0 <= k && k === chunks.length
-    //@ invariant size >= 1
-    //@ invariant start === Math.min(k * size, items.length)
-    //@ invariant k <= parts
-    //@ decreases items.length - start
-    chunks.push(items.slice(start, start + size));
-    k = k + 1;
-    if (start + size >= items.length) {
-      start = items.length;
-    } else {
-      start = start + size;
-    }
-  }
-  return chunks;
+/** Materialize exactly the number of contiguous slices proved by Bend. */
+export function splitChunks<T>(items: T[], parts: number): T[][] {
+  if (!Number.isInteger(parts) || parts < 1) throw new RangeError('Expected a positive integer part count');
+  const { size, count } = chunkLayout(items.length, parts);
+  return Array.from({ length: count }, (_, k) => items.slice(k * size, (k + 1) * size));
 }
 
 function runAutolinkWorker(job: AutolinkJob): Promise<AutolinkResult> {
@@ -406,5 +374,3 @@ function injectAudioId(
     if (audioId) matches[0]!['='] = audioId;
   }
 }
-
-export { splitChunks }

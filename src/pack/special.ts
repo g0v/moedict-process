@@ -1,5 +1,6 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
+import { kernel, stringOf, unitsOf } from '../bend/host';
 import type { GrokEntry, Lang } from './types';
 import { assertNoPua, HAKKA_LITERAL_PUA } from './autolink';
 
@@ -173,44 +174,16 @@ export function appendTwblgEmptyReadings(
   }
 }
 
-/** Minimal RFC-style CSV row parser (handles quoted fields). */
+/**
+ * Minimal RFC-style CSV row parser: splits on commas outside double-quoted
+ * regions; a doubled `"` inside a quoted field decodes to one `"`.
+ */
 function parseCsvLine(line: string): string[] {
-  //@ verify
-  //@ requires line.length >= 0
-  //@ ensures \result.length >= 1
-  //@ ensures \result.length <= line.length + 1
-  //@ contract Splits on commas outside double-quoted regions; a doubled `"` inside a quoted field decodes to one `"`.
-  const out: string[] = [];
-  let cur = '';
-  let inQuotes = false;
-  let i = 0;
-  while (i < line.length) {
-    //@ invariant 0 <= i && i <= line.length
-    //@ invariant out.length <= i
-    //@ invariant out.length >= 0
-    let stride = 1;
-    const ch = line.charCodeAt(i);
-    if (inQuotes) {
-      if (ch === 34) {
-        if (i + 1 < line.length && line.charCodeAt(i + 1) === 34) {
-          cur += '"';
-          stride = 2;
-        } else {
-          inQuotes = false;
-        }
-      } else {
-        cur += line.slice(i, i + 1);
-      }
-    } else if (ch === 34) {
-      inQuotes = true;
-    } else if (ch === 44) {
-      out.push(cur);
-      cur = '';
-    } else {
-      cur += line.slice(i, i + 1);
-    }
-    i = i + stride;
+  const fields: string[] = [];
+  let cursor = kernel.parse_csv_line(unitsOf(line));
+  while (cursor.$ === 'Con') {
+    fields.push(stringOf(cursor.head));
+    cursor = cursor.tail;
   }
-  out.push(cur);
-  return out;
+  return fields;
 }

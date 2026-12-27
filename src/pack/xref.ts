@@ -1,5 +1,6 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
+import { reverseXrefId, reverseXrefWord } from '../bend/xref';
 import { normalizeHakkaPua } from './hakka-pua';
 import { assertNoPua, HAKKA_LITERAL_PUA } from './autolink';
 import { codepointCount } from './codepoint';
@@ -8,19 +9,7 @@ import { canonicalJson } from './serializer';
 type StringMap = Record<string, string>;
 type ReverseXrefById = Record<string, Record<string, string[]>>;
 
-export function reverseXrefId(heteronymId: string): string {
-  //@ verify
-  //@ requires heteronymId.length > 0
-  //@ ensures \result === heteronymId
-  return heteronymId;
-}
-
-export function reverseXrefWord(mandarin: string): string {
-  //@ verify
-  //@ requires mandarin.length > 0
-  //@ ensures \result === mandarin
-  return mandarin;
-}
+export { reverseXrefId, reverseXrefWord };
 
 function append(map: StringMap, key: string, value: string): void {
   map[key] = map[key] === undefined ? value : `${map[key]},${value}`;

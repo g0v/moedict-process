@@ -2,11 +2,20 @@ import { afterEach, beforeEach, describe, expect, it } from 'bun:test';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 import { tmpdir } from 'node:os';
-import { writeXrefs } from '~/pack/xref';
+import { reverseXrefId, reverseXrefWord, writeXrefs } from '~/pack/xref';
 
 function readJson(out: string, rel: string): unknown {
   return JSON.parse(fs.readFileSync(path.join(out, rel), 'utf8'));
 }
+
+describe('reverse xref identity', () => {
+  it('round-trips IDs and words through the kernel, including astral and unpaired units', () => {
+    for (const text of ['9746', '依照', '𠊎仔', '\uD800', '']) {
+      expect(reverseXrefId(text)).toBe(text);
+      expect(reverseXrefWord(text)).toBe(text);
+    }
+  });
+});
 
 describe('writeXrefs', () => {
   let input: string;
@@ -59,6 +68,27 @@ describe('writeXrefs', () => {
     expect(fs.readFileSync(path.join(out, 'a', 'xref.json'), 'utf8')).toBe(
       '{"t":{"依照":"照","按照":"照","照":"","萌":"發穎","證照":"照"}}\n',
     );
+  });
+
+  it('splits Taiwanese rows on bare commas after BOM and CRLF, ignoring extra columns', () => {
+    fs.writeFileSync(
+      path.join(input, 'x-華語對照表.csv'),
+      [
+        '\uFEFF華語,詞條編號,詞條名稱',
+        '他們,0042,𪜶,備註',
+        '"他,們",43,𪜶',
+        '他們,44',
+        '他們,45,𪜶2',
+        '',
+      ].join('\r\n'),
+    );
+    writeXrefs(input, out, new Set(['他們', '他,們', '"他']));
+    expect(readJson(out, 'a/xref.json')).toEqual({
+      t: { 萌: '發穎', 他們: '𪜶' },
+    });
+    expect(readJson(out, 't/xref-by-id.json')).toEqual({
+      a: { '𪜶': { '0042': ['他們'] } },
+    });
   });
 
   it('normalizes Hakka tokens and preserves M2H/H2M asymmetry', () => {
